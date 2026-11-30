@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-11-30 (ingest of 2026-11-30)
+
+**Source ingested**: `raw/2026-11-30-ai-agent-identity-news.md` (Monday; has research section).
+
+**Pages created**: `wiki/2026-11-30-ai-agent-identity-news.md`. No new concept or country pages (research items added to the existing `research.md`).
+
+**Pages updated**: `china-ai-agent-policy.md` (CAC distributed digital-identity provisions, Art. 34; summary), `kenya-ai-agent-policy.md` (ODPC Guidance Note on AI; summary), `research.md` (five items), `estonia-ai-agent-id.md` (no-change note), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `agent-standards-and-interoperability.md`, `index.md`.
+
+**Contradictions / corrections**: none. The CAC provisions are a separate instrument from the June 2026 interconnection standard (recorded from secondary SCMP reporting); they neither confirm nor overturn it, and the June standard still needs primary verification. The Kenya ODPC note is a different instrument from the API-platform plan and is consistent with it. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand. *Gaps*: ODPC release day unconfirmed; relationship between the new OAuth delegation gap-analysis draft, agentproto and OAuth-over-AGTP needs verification.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-11-27 (ingest of 2026-11-27)
 
 **Source ingested**: `raw/2026-11-27-ai-agent-identity-news.md` (Friday; no research section).

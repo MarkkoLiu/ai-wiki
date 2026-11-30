@@ -2,9 +2,9 @@
 
 **Summary**: Academic papers, preprints, and technical studies on AI-agent identity, authorization, and accountability, surfaced in Monday research roundups.
 
-**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md
+**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-11-30
 
 ---
 
@@ -220,6 +220,25 @@ Khan and Syed, [arXiv:2611.18999](https://arxiv.org/abs/2611.18999) (submitted 1
 ### Signed Authorization-Evidence Records for AI Agent Actions (standards research)
 Munoz, [draft-munoz-wimse-authorization-evidence-02](https://www.ietf.org/ietf-ftp/internet-drafts/draft-munoz-wimse-authorization-evidence-02.html) (rev. 02, 20 Nov; individual Internet-Draft, not an RFC): a signed **Permit** for a pre-execution decision paired with a **Closure Record** of dispatch evidence; links workload identity and delegated-subject context to parent–child authorization records. Distinguishes identifiability from evidence of what was permitted; does not prove execution or legal authority. Earlier revisions are not recorded in this wiki. Compare the Agent Authority Transition Receipts draft (2026-09-21). Related: [[agent-standards-and-interoperability]].
 
+## 2026-11-30: approval vs policy administration, authority ceilings, user stranding, OAuth delegation gaps, TIP v1.10
+
+Five newly published or newly surfaced primary sources; original submission/revision dates retained and not represented as in-window publication dates (source: 2026-11-30-ai-agent-identity-news.md).
+
+### When Answering Is Administering (preprint)
+Fei et al., [arXiv:2611.32195](https://arxiv.org/abs/2611.32195) (submitted 24 Nov): examines approval and policy changes across thirteen permission designs in ten coding-agent systems. Recommends keeping approval for an individual action separate from authority to administer future policy, and retaining evidence of who authorized each rule. Related: [[agent-authorization-and-delegation]]; compare agent policy-authorship hazards (2026-09-28 above).
+
+### Are You Still the Agent I Authorized? (preprint, v2)
+Zhang and Zhang, [arXiv:2607.23586v2](https://arxiv.org/abs/2607.23586v2) (v2 revised 25 Nov; first submitted 26 Jul): rules for whether an existing grant survives changes to an agent's skills, tools or workflow. Authority may vary below a user-set **ceiling** but cannot raise it using evidence the agent itself produced (non-amplification). Persistent identity does not mean a materially changed agent is still the subject the user authorized. The result depends on complete mediation, trustworthy monitoring and attenuating delegation; not a production-security guarantee. Related: [[ai-agent-identity]], [[estonia-ai-agent-id]] (what a stable agent code does and does not attest); compare authorization drift (2026-11-09 above).
+
+### Protecting the System, Stranding the User (workshop paper)
+Bhatia and Neuman, [arXiv:2611.19598](https://arxiv.org/abs/2611.19598) (submitted 14 Nov; arXiv record reports acceptance as a HAIPS workshop poster): preventing privilege escalation is insufficient if a halted multi-agent workflow leaves the delegating user bearing the consequences. Questions definitive claims of verified user intent and proposes coupling recovery or compensating actions to authorization capabilities. Architectural arguments and hypotheses, not evidence of deployment or harm elimination. Compare the reversibility agenda (2026-11-16 above) and Kenya ODPC's rollback expectation ([[kenya-ai-agent-policy]]).
+
+### Delegation for Agentic AI in OAuth-Based Architectures (standards research)
+Abdallah et al., [draft-cea-list-vaultys-oauth-agent-deleg-reqs-gaps-00](https://datatracker.ietf.org/doc/draft-cea-list-vaultys-oauth-agent-deleg-reqs-gaps/00/) (individual Internet-Draft, posted 25 Nov; not an RFC): compares OAuth specifications and proposals against multi-step agent delegation; identifies gaps in how independent services verify a grant's origin and limits, apply revocation across a chain, and attribute actions for audit. Requirements and gap analysis only. Related: [[agent-standards-and-interoperability]].
+
+### TIP for AI Agents, v1.10 (publisher specification)
+The AI Lab, [TIP for AI Agents v1.10](https://theailab.org/whitepaper/tip-for-ai-agents) (published 29 Nov): ties an agent identifier to a verified operator, records permissions in a separate **mandate**, and calls for receiving services to sign **receipts**. The revision clarifies checks on existing TIP nodes and ends mandates signed with a replaced key. Publisher-led, not a recognized standard; registration for agent records is pending per the publisher. Earlier versions are not recorded in this wiki. Related: [[agent-standards-and-interoperability]], [[ai-agent-identity]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -239,3 +258,6 @@ Munoz, [draft-munoz-wimse-authorization-evidence-02](https://www.ietf.org/ietf-f
 - [[united-kingdom-ai-agent-policy]]
 - [[2026-11-16-ai-agent-identity-news]]
 - [[2026-11-23-ai-agent-identity-news]]
+- [[2026-11-30-ai-agent-identity-news]]
+- [[kenya-ai-agent-policy]]
+- [[china-ai-agent-policy]]

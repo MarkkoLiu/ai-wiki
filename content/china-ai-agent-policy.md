@@ -1,10 +1,10 @@
 # China: AI Agent Identity Policy
 
-**Summary**: China reportedly introduced a national standard for AI-agent interconnection that includes unified identity management and identity-code provisions for AI agents (2026-06-26).
+**Summary**: China reportedly introduced a national standard for AI-agent interconnection that includes unified identity management and identity-code provisions for AI agents (2026-06-26, secondary reporting). On 2026-11-27 the CAC published primary distributed digital-identity provisions whose Article 34 encourages (voluntary) agent identification, effective 1 March 2027.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-17
+**Last updated**: 2026-11-30
 
 ---
 
@@ -39,6 +39,14 @@ Zetrix (Malaysia-linked issuer) announced with CAICT a KYA service tying verifia
 - CAICT announced an agent-collaboration and MCP application-security standards project; initiation traces to a 3 Nov ministry plan, with no in-window approval, final standard or operative requirement shown (source: 2026-11-13-ai-agent-identity-news.md, citing [CAICT](https://aihub.caict.ac.cn/docs/TCS5VZ6QmVGR)).
 - Secondary commentary describes a "first national AI agent policy framework" dated **8 May 2026** (source: 2026-11-13-ai-agent-identity-news.md, citing [Present of AI](https://presentofai.mataroa.blog/blog/china-publishes-first-national-ai-agent-policy-framework/)). This wiki otherwise records a June 2026 national *standard* (SCMP, above). Whether the May framework and the June standard are distinct instruments **needs verification**; neither is confirmed from primary text. See [[2026-11-13-ai-agent-identity-news]].
 
+## 2026-11-27: CAC distributed digital-identity provisions encourage agent identification (primary)
+
+The Cyberspace Administration of China and ten other departments published provisions on interoperability and mutual recognition of **distributed digital identity** (published 27 Nov 2026, 19:00 China time; notice signed 13 Nov). **Article 34** explicitly encourages using the framework to identify agents and to support trust and interoperability between them. The framework uses identifiers, keys and verifiable credentials or attestations; registration is **voluntary** after identity verification; credentials may also be used for data authorization and delegated tasks. The provisions take effect on **1 March 2027** (source: 2026-11-30-ai-agent-identity-news.md, citing [CAC — distributed digital-identity provisions](https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm), primary, esp. Arts 5, 12–13 and 34; and [Xinhua](https://www3.xinhuanet.com/politics/20261127/b4748ddc9f474c8996c881fa601577d8/c.html), secondary state media, confirming the effective date).
+
+**Status and limits**: does not require every AI agent to register, does not grant agents legal personality, and does not make identity alone proof of unlimited authority (same source).
+
+**Relation to earlier claims**: this is the first *primary* Chinese government text in this wiki that ties agent identification to a national identity framework. It is a separate instrument from the June 2026 AI-agent interconnection standard recorded above from secondary SCMP reporting; the report cautions that Article 34's encouragement should not be confused with a finalized standalone agent-interconnection standard. Not a contradiction — the June standard is neither confirmed nor overturned, and its content still **needs verification** against primary text. Note the voluntary, credential-based model here differs in kind from the "identity-code" framing in the SCMP account; whether the two will be linked is not stated. See [[2026-11-30-ai-agent-identity-news]], [[ai-agent-identity]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -50,3 +58,5 @@ Zetrix (Malaysia-linked issuer) announced with CAICT a KYA service tying verifia
 - [[malaysia-ai-agent-policy]]
 - [[agent-standards-and-interoperability]]
 - [[2026-11-13-ai-agent-identity-news]]
+- [[2026-11-30-ai-agent-identity-news]]
+- [[agent-authorization-and-delegation]]

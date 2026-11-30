@@ -2,9 +2,9 @@
 
 **Summary**: The technical standards layer beneath national policy — runtime control, agent discovery, workload identity, and delegation protocols — and the recurring finding that discovery, identity, authorization, and accountability are distinct layers that are often conflated.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-24
+**Last updated**: 2026-11-30
 
 ---
 
@@ -148,6 +148,13 @@ The next phase of MAS's SAFR programme would develop a **common protocol** for f
 
 Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0 over the Agent Transfer Protocol (AGTP): a token is bound to the agent that can prove control of the corresponding key, and a subagent needing direct access obtains its **own** token through an exchange that checks the delegation chain (source: 2026-11-24-ai-agent-identity-news.md, citing [IETF Datatracker](https://datatracker.ietf.org/doc/draft-hood-oauth-over-agtp/) and [IETF publication notice](https://mailarchive.ietf.org/arch/msg/i-d-announce/Q8920rfXTc-vn0Ba9LhszZkvVDA/), primary, 23 Nov 18:02 UTC). An individual submission, not an endorsed IETF standard or RFC. Relates to the agentproto requirement to propagate authority through delegation chains (2026-11-20 above); whether AGTP itself is recorded elsewhere in this wiki or has working-group status **needs verification**. See [[2026-11-24-ai-agent-identity-news]].
 
+## 2026-11-30: OAuth delegation gap analysis; TIP v1.10; China's identity-interoperability provisions
+
+- **IETF individual draft — Delegation for Agentic AI in OAuth-Based Architectures (-00, 25 Nov)**: requirements and gap analysis on verifying grant origin and limits across independent services, chain-wide revocation and audit attribution (source: 2026-11-30-ai-agent-identity-news.md, citing [IETF Datatracker](https://datatracker.ietf.org/doc/draft-cea-list-vaultys-oauth-agent-deleg-reqs-gaps/00/), primary). Not an RFC. Overlaps the agentproto requirement to propagate withdrawal of authority through delegation chains (2026-11-20 above) and the OAuth-over-AGTP per-subagent tokens (2026-11-23 above); the drafts' relationship **needs verification**.
+- **TIP for AI Agents v1.10 (The AI Lab, 29 Nov)**: identifier tied to a verified operator, separate mandate, signed receipts; revision ends mandates signed with a replaced key (source: 2026-11-30-ai-agent-identity-news.md, citing [The AI Lab](https://theailab.org/whitepaper/tip-for-ai-agents), primary). Publisher-led specification, not a recognized standard; agent-record registration pending.
+- **China CAC distributed digital-identity provisions (27 Nov)**: national interoperability and mutual-recognition rules for identifiers, keys and verifiable credentials, with Article 34 encouraging use for agent identification and cross-agent trust (source: 2026-11-30-ai-agent-identity-news.md, citing [CAC](https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm), primary). Not a standalone agent-interconnection standard. See [[china-ai-agent-policy]].
+- Detailed research entries on [[research]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -181,3 +188,4 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - [[2026-11-19-ai-agent-identity-news]]
 - [[2026-11-23-ai-agent-identity-news]]
 - [[2026-11-24-ai-agent-identity-news]]
+- [[2026-11-30-ai-agent-identity-news]]
