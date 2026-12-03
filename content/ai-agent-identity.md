@@ -2,9 +2,9 @@
 
 **Summary**: The emerging concept of giving AI agents their own verifiable digital identity — separate from, but bound to, the human, company, or institution they act for — so their actions can be scoped, authorized, and audited.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-03
 
 ---
 
@@ -119,6 +119,14 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - **Identifier + operator + mandate + receipt (TIP v1.10)**: a publisher-led specification separates the agent identifier (tied to a verified operator) from a permissions mandate and signed receipts (source: 2026-11-30-ai-agent-identity-news.md, citing [The AI Lab](https://theailab.org/whitepaper/tip-for-ai-agents)). See [[agent-standards-and-interoperability]].
 - **Estonia**: no change; still no jurisdiction shown to have enacted agent identity codes (source: 2026-11-30-ai-agent-identity-news.md).
 
+## Update 2026-12-01 to 2026-12-03
+
+- **Identity is checked separately from mandate (UK FCA)**: firms should check an agent's identity and mandate; agents disguising their identity is poor practice (source: 2026-12-01-ai-agent-identity-news.md, citing [FCA — Personal AI agents: good practice and areas for improvement](https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents), primary). See [[united-kingdom-ai-agent-policy]].
+- **Per-agent attested identity in a major cloud (AWS preview)**: distinguishes individual agents sharing one IAM role; runtime attestation; SPIFFE-based short-lived credentials (source: 2026-12-02-ai-agent-identity-news.md, citing [AWS — Agent and workload identity preview](https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/), primary company announcement).
+- **Cross-border recognition of agent credentials (ITU FG-TIDA draft charter v0.3)**: recognition across jurisdictions, responsibility traced to the operator, due-process revocation, limited disclosure of requester identity; awaiting approval (source: 2026-12-02-ai-agent-identity-news.md, citing [FG-TIDA draft charter, version 0.3](https://tida-datatracker.org/doc/fg-tida-contribution-73/), primary). See [[agent-standards-and-interoperability]].
+- **Unique cryptographic credential for financial agents (US witness proposal)**: Lead Bank testimony's Authorized Financial Agent category (source: 2026-12-03-ai-agent-identity-news.md, citing [committee release](https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411267), [hearing record](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119616) and [Khalili written testimony, p. 4](https://docs.house.gov/meetings/BA/BA00/20261202/119616/HHRG-119-BA00-Wstate-KhaliliE-20261202.pdf#page=4), primary; recommendation only). See [[united-states-ai-agent-policy]].
+- **Estonia**: no change; no jurisdiction yet shown to have enacted agent identity codes (sources: 2026-12-01-ai-agent-identity-news.md; 2026-12-02-ai-agent-identity-news.md; 2026-12-03-ai-agent-identity-news.md).
+
 ## Related pages
 
 - [[agent-standards-and-interoperability]]
@@ -157,3 +165,7 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - [[papua-new-guinea-ai-agent-policy]]
 - [[2026-11-30-ai-agent-identity-news]]
 - [[kenya-ai-agent-policy]]
+- [[2026-12-01-ai-agent-identity-news]]
+- [[2026-12-02-ai-agent-identity-news]]
+- [[2026-12-03-ai-agent-identity-news]]
+- [[south-africa-ai-agent-policy]]

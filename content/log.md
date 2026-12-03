@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-03 (catch-up ingest of 2026-12-01, 2026-12-02 and 2026-12-03)
+
+**Sources ingested**: `raw/2026-12-01-ai-agent-identity-news.md` (Tuesday), `raw/2026-12-02-ai-agent-identity-news.md` (Wednesday), `raw/2026-12-03-ai-agent-identity-news.md` (Thursday). No research sections.
+
+**Pages created**: `wiki/2026-12-01-ai-agent-identity-news.md`, `wiki/2026-12-02-ai-agent-identity-news.md`, `wiki/2026-12-03-ai-agent-identity-news.md`; `wiki/south-africa-ai-agent-policy.md` (new country page — South Africa not previously covered).
+
+**Pages updated**: `united-kingdom-ai-agent-policy.md` (FCA personal-agent good/poor practice), `united-states-ai-agent-policy.md` (FDIC RFI; AWS agent identity preview; House Financial Services hearing / Authorized Financial Agent testimony), `south-korea-ai-agent-policy.md` (Kakao Pay/KFTC pilot; summary revised), `agent-standards-and-interoperability.md` (FG-TIDA charter v0.3, AWS SPIFFE, G7 HAIP), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no-change note), `index.md`.
+
+**Contradictions / corrections**: none in content. The FCA guide follows the 2026-11-24 FCA expectations (progression). *Report-coverage inconsistency*: the 12-03 report says the archive had no 2 December edition and starts its window at 1 Dec 09:00 — the same start as the 12-02 report, which does exist (both generated ~1 minute apart on 3 Dec). Items do not overlap; noted on both summary pages. The 12-03 window also ends at 18:35, not 09:00. *Gaps*: South Africa discussion paper's detailed controls not verified (full PDF not retrieved); Korean pilot rests on secondary reporting; FCA and OECD.AI publication times not given. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; bill 1092 SE still sent to first reading.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-11-30 (ingest of 2026-11-30)
 
 **Source ingested**: `raw/2026-11-30-ai-agent-identity-news.md` (Monday; has research section).

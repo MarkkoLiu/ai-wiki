@@ -2,9 +2,9 @@
 
 **Summary**: The technical standards layer beneath national policy — runtime control, agent discovery, workload identity, and delegation protocols — and the recurring finding that discovery, identity, authorization, and accountability are distinct layers that are often conflated.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-03
 
 ---
 
@@ -155,6 +155,13 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - **China CAC distributed digital-identity provisions (27 Nov)**: national interoperability and mutual-recognition rules for identifiers, keys and verifiable credentials, with Article 34 encouraging use for agent identification and cross-agent trust (source: 2026-11-30-ai-agent-identity-news.md, citing [CAC](https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm), primary). Not a standalone agent-interconnection standard. See [[china-ai-agent-policy]].
 - Detailed research entries on [[research]].
 
+## 2026-12-01: FG-TIDA draft charter on cross-border credentials; AWS SPIFFE-based agent identities; G7 HAIP findings
+
+- **ITU FG-TIDA draft charter v0.3 (recorded 1 Dec; primary contribution)**: revised at the Paris meeting; proposes a framework for authorities to recognize agent credentials issued in other jurisdictions, trace responsibility to the agent's operator, revoke participation subject to due process, and limit disclosure of a requester's identity to authorized verifiers. Submitted, **awaiting approval** (source: 2026-12-02-ai-agent-identity-news.md, citing [FG-TIDA draft charter, version 0.3](https://tida-datatracker.org/doc/fg-tida-contribution-73/), primary). The first concrete text on the cross-border mutual-recognition goal noted as an open question since the 2026-09-18 launch (above); how it would interact with national schemes still **needs verification**.
+- **AWS agent and workload identity preview (1 Dec)**: runtime-attested identities for individual agents sharing an IAM role, with short-lived SPIFFE-based credentials — a large-cloud implementation of SPIFFE for agents (source: 2026-12-02-ai-agent-identity-news.md, citing [AWS — Agent and workload identity preview](https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/), primary company announcement).
+- **OECD.AI on G7 HAIP 2.0 reports (1 Dec)**: 8 of 26 organisations building or deploying agents assess risks from interactions among agents; 5 describe how they monitor them; some use distinct identities and permissions per agent (source: 2026-12-02-ai-agent-identity-news.md, citing [OECD.AI — Early findings from HAIP 2.0](https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework), primary analysis of voluntary self-reports).
+- **Korea agent-payments pilot (1 Dec)** aims at shared authentication/approval specifications (source: 2026-12-03-ai-agent-identity-news.md, citing [Yonhap News Agency](https://www.yna.co.kr/view/AKR20261202082600017?section=economy/all), secondary). See [[south-korea-ai-agent-policy]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -189,3 +196,6 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - [[2026-11-23-ai-agent-identity-news]]
 - [[2026-11-24-ai-agent-identity-news]]
 - [[2026-11-30-ai-agent-identity-news]]
+- [[2026-12-02-ai-agent-identity-news]]
+- [[2026-12-03-ai-agent-identity-news]]
+- [[south-korea-ai-agent-policy]]

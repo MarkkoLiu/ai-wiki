@@ -2,9 +2,9 @@
 
 **Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation.
 
-**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md
+**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-27
+**Last updated**: 2026-12-03
 
 ---
 
@@ -117,6 +117,10 @@ The FPC's November record (meeting 19 Nov, published 26 Nov) says consumer agent
 
 Economic Secretary Lucy Rigby's TechUK speech (delivered 25 Nov, published 26 Nov) names identity, consent, fraud, responsibility and liability as central questions for autonomous payments, and supports government, FCA, technology-provider and financial-sector collaboration through the **Agentic Policy Sprint**, with clear accountability and early regulatory engagement (source: 2026-11-27-ai-agent-identity-news.md, citing [HM Treasury speech](https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-techuk), primary). Supporting coverage for the FCA sprint recorded under 2026-11-24 above and Treasury's 2026-11-18 liability remarks — not a new launch or legislation. No contradiction.
 
+## 2026-11-30: FCA good and poor practice for personal AI agents
+
+The FCA published examples for firms and agent providers. **Good practice**: explicit, revocable consent; transaction limits; a way to stop the agent; clear information on what revocation means for a transaction under way; checking an agent's identity and mandate; recording authority and actions for traceability; clarifying liability and redress. **Poor practice**: agents instructing payments without consent being considered; agents disguising their identity; agents accessing accounts through customers' security credentials — identifying an agent is not treated as sufficient authorization (source: 2026-12-01-ai-agent-identity-news.md, citing [FCA — Personal AI agents: good practice and areas for improvement](https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents), primary). Illustrates existing requirements; **no new requirements**; publication time not given. Concrete follow-on to the 2026-11-24 FCA expectations above — a progression, not a contradiction. See [[agent-authorization-and-delegation]] and [[2026-12-01-ai-agent-identity-news]].
+
 ## Related pages
 
 
@@ -146,3 +150,4 @@ Economic Secretary Lucy Rigby's TechUK speech (delivered 25 Nov, published 26 No
 - [[2026-09-22-ai-agent-identity-news]]
 - [[2026-11-26-ai-agent-identity-news]]
 - [[2026-11-27-ai-agent-identity-news]]
+- [[2026-12-01-ai-agent-identity-news]]

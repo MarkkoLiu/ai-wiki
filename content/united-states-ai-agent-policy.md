@@ -2,9 +2,9 @@
 
 **Summary**: NIST guidance (2026-08) argues AI agents need first-class identities — unique identifiers, credentials, and entitlements bound to a responsible user or system — building on existing standards like OAuth 2.0 and SPIFFE.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-24
+**Last updated**: 2026-12-03
 
 ---
 
@@ -174,6 +174,18 @@ Senators Maria Cantwell and Mike Rounds urged the White House to coordinate a na
 
 Inside AI Policy (23 Nov; secondary) covered a Bank Policy Institute analysis (20 Nov; primary background) recommending banks block agent access through unapproved channels and warn customers about potential losses; BPI argues current safeguards leave banks exposed to mistaken or fraudulent transactions and actions outside the customer's intended scope (source: 2026-11-24-ai-agent-identity-news.md, citing [Inside AI Policy](https://insideaipolicy.com/ai-daily-news/bank-policy-institute-warns-insufficient-controls-around-ai-agents-seeking-access) and [BPI](https://bpi.com/ai-agents-should-not-access-financial-accounts-just-yet/)). An industry policy group's position, not a rule or regulator decision. Consistent with the 2026-10-25 reports of banks blocking third-party agents and the OCC examiner framework (2026-11-04) above; no contradiction. See [[2026-11-24-ai-agent-identity-news]].
 
+## 2026-12-01: FDIC request for information on examining agentic AI
+
+The FDIC asks whether bank IT examinations should change to assess how institutions manage agentic-AI infrastructure, interoperability and architecture, how examiners should assess safeguards, and how to tell controlled pilots from production deployments; comments through **15 January 2027** (source: 2026-12-02-ai-agent-identity-news.md, citing [Federal Register — FDIC RFI](https://www.govinfo.gov/content/pkg/FR-2026-12-01/html/2026-24372.htm), primary). An information request, not a rule. Adds a second bank regulator alongside the OCC examiner framework (2026-11-04 above); no contradiction. See [[2026-12-02-ai-agent-identity-news]].
+
+## 2026-12-01: AWS previews attested per-agent identities
+
+AWS previewed identities that distinguish individual agents sharing one IAM role; the runtime attests the agent's identity for access policies and audit logs, with short-lived SPIFFE-based credentials (source: 2026-12-02-ai-agent-identity-news.md, citing [AWS — Agent and workload identity preview](https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/), primary company announcement). A preview feature and vendor claim, consistent with the NIST/SPIFFE approach at the top of this page. See [[ai-agent-identity]].
+
+## 2026-12-02: House Financial Services hearing; "Authorized Financial Agent" proposal
+
+The House Financial Services Committee held a hearing on the future of financial services; the chair called for clarity on how existing rules apply to AI. In written testimony (posted 30 Nov), Lead Bank's Erica Khalili proposed an **Authorized Financial Agent** category: a unique cryptographic credential; verifiable, revocable delegation limited by amount, counterparty, jurisdiction and duration; tested shutdown; consumer rights to suspend an agent and get human review (source: 2026-12-03-ai-agent-identity-news.md, citing [committee release](https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411267), [hearing record](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119616) and [Khalili written testimony, p. 4](https://docs.house.gov/meetings/BA/BA00/20261202/119616/HHRG-119-BA00-Wstate-KhaliliE-20261202.pdf#page=4), primary). A **witness recommendation**, not congressional adoption or an enacted rule. See [[agent-authorization-and-delegation]] and [[2026-12-03-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -210,3 +222,5 @@ Inside AI Policy (23 Nov; secondary) covered a Bank Policy Institute analysis (2
 - [[2026-11-23-ai-agent-identity-news]]
 - [[2026-11-20-ai-agent-identity-news]]
 - [[2026-11-24-ai-agent-identity-news]]
+- [[2026-12-02-ai-agent-identity-news]]
+- [[2026-12-03-ai-agent-identity-news]]

@@ -1,10 +1,10 @@
 # South Korea: AI Agent Policy
 
-**Summary**: South Korea appears so far only through a corporate disclosure: SK Telecom's first AI Governance Report (26 October 2026), describing employee-ID-numbered agents with named human supervisors. No Korean government policy is yet covered in this wiki.
+**Summary**: South Korea appears through SK Telecom's first AI Governance Report (26 October 2026), describing employee-ID-numbered agents with named human supervisors, and an industry pilot (agreement signed 1 December 2026) by Kakao Pay, the Korea Financial Telecommunications and Clearings Institute and others to test authentication and approval for AI-agent payments. No Korean government policy is yet covered in this wiki.
 
-**Sources**: 2026-10-26-ai-agent-identity-news.md
+**Sources**: 2026-10-26-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md
 
-**Last updated**: 2026-10-26
+**Last updated**: 2026-12-03
 
 ---
 
@@ -14,8 +14,13 @@
 - A lifecycle framework — identification, access control, monitoring, evaluation, suspension or retirement — is described as developing; some elements are future plans (source: 2026-10-26-ai-agent-identity-news.md, citing [SK Telecom newsroom](https://news.sktelecom.com/232386), primary, Korean; full page not inspected).
 - **Status**: an organizational model linking agent identity to human responsibility. Not a government-issued code, legal personhood or a national legal requirement. Details rest on newspaper reporting, not the full report (needs verification against the primary report).
 
+## 2026-12-01: joint pilot on authentication and approval for AI-agent payments
+
+Yonhap (2 Dec, 11:26 KST; secondary) reports Kakao Pay, the Korea Financial Telecommunications and Clearings Institute and other financial firms signed a pilot agreement on 1 Dec to test user authentication, payment approval and security across institutions and payment methods, aiming at shared specifications (source: 2026-12-03-ai-agent-identity-news.md, citing [Yonhap News Agency](https://www.yna.co.kr/view/AKR20261202082600017?section=economy/all), secondary). **Status**: proof of concept and specifications work — not a national standard or general authorization for agents to access bank accounts. Primary confirmation from the participants **needs verification**. See [[agent-authorization-and-delegation]] and [[2026-12-03-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
 - [[agent-authorization-and-delegation]]
 - [[2026-10-26-ai-agent-identity-news]]
+- [[2026-12-03-ai-agent-identity-news]]
