@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-04 (ingest of 2026-12-04)
+
+**Source ingested**: `raw/2026-12-04-ai-agent-identity-news.md` (Friday; no research section). Window 3 Dec 18:35:42 to 4 Dec 09:00 Helsinki — follows on cleanly from the 12-03 report's coverage end.
+
+**Pages created**: `wiki/2026-12-04-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `united-states-ai-agent-policy.md` (New York DFS RFI on consumer authorization for agentic AI; Connecticut proposed insurance bulletin on testing agent permissions and human approval), `india-ai-agent-policy.md` (RBI final model-risk guidance on autonomous AI; summary revised), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no-change note), `index.md`.
+
+**Contradictions / corrections**: none. No earlier RBI draft is recorded in the wiki, so the final guidance supersedes nothing here. NY and CT add state regulators alongside the federal OCC framework and FDIC RFI; consistent. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; bill 1092 SE still sent to first reading. *Gaps*: RBI specifics rest on secondary reporting (primary PDF not retrieved — needs verification); NY/CT release hours unverified against the evening cutoff.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-03 (catch-up ingest of 2026-12-01, 2026-12-02 and 2026-12-03)
 
 **Sources ingested**: `raw/2026-12-01-ai-agent-identity-news.md` (Tuesday), `raw/2026-12-02-ai-agent-identity-news.md` (Wednesday), `raw/2026-12-03-ai-agent-identity-news.md` (Thursday). No research sections.

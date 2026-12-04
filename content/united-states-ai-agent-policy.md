@@ -2,9 +2,9 @@
 
 **Summary**: NIST guidance (2026-08) argues AI agents need first-class identities — unique identifiers, credentials, and entitlements bound to a responsible user or system — building on existing standards like OAuth 2.0 and SPIFFE.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-04
 
 ---
 
@@ -186,6 +186,14 @@ AWS previewed identities that distinguish individual agents sharing one IAM role
 
 The House Financial Services Committee held a hearing on the future of financial services; the chair called for clarity on how existing rules apply to AI. In written testimony (posted 30 Nov), Lead Bank's Erica Khalili proposed an **Authorized Financial Agent** category: a unique cryptographic credential; verifiable, revocable delegation limited by amount, counterparty, jurisdiction and duration; tested shutdown; consumer rights to suspend an agent and get human review (source: 2026-12-03-ai-agent-identity-news.md, citing [committee release](https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411267), [hearing record](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119616) and [Khalili written testimony, p. 4](https://docs.house.gov/meetings/BA/BA00/20261202/119616/HHRG-119-BA00-Wstate-KhaliliE-20261202.pdf#page=4), primary). A **witness recommendation**, not congressional adoption or an enacted rule. See [[agent-authorization-and-delegation]] and [[2026-12-03-ai-agent-identity-news]].
 
+## 2026-12-03: New York DFS request for information on consumer authorization for agents
+
+New York's Department of Financial Services asks how firms distinguish agent actions from human actions, verify that an agent stays within a consumer's authorization, and preserve evidence of what the consumer permitted, and who in the chain can detect or stop unauthorized actions. Responses due **16 February 2027**; they will inform possible supervisory or regulatory action (source: 2026-12-04-ai-agent-identity-news.md, citing [DFS request for information](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI) and [DFS announcement](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203), primary). An information request, not a rule — the first **state** financial regulator on this page, alongside the federal OCC framework (2026-11-04) and FDIC RFI (2026-12-01). See [[agent-authorization-and-delegation]] and [[2026-12-04-ai-agent-identity-news]].
+
+## 2026-12-03: Connecticut proposes testing agent permissions in insurance
+
+Connecticut's Insurance Department is consulting on a supplemental bulletin: for tools presenting material risk of adverse consumer outcomes, insurers would test whether tools stay within authorized tasks, tools, data and permissions, respect applicable human-approval requirements, and can be stopped or corrected when acting outside their authority. Comments close **15 January 2027** (source: 2026-12-04-ai-agent-identity-news.md, citing [Connecticut Insurance Department announcement](https://portal.ct.gov/cid/press-releases/2026-press-releases/2026-12-03-proposed-ai-testing-guidance) and [proposed bulletin, section 4](https://portal.ct.gov/cid/-/media/cid/1_bulletins/bulletin-mc-25a-dec2026.pdf#page=3), primary). A proposal under consultation, not final guidance. See [[2026-12-04-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -224,3 +232,4 @@ The House Financial Services Committee held a hearing on the future of financial
 - [[2026-11-24-ai-agent-identity-news]]
 - [[2026-12-02-ai-agent-identity-news]]
 - [[2026-12-03-ai-agent-identity-news]]
+- [[2026-12-04-ai-agent-identity-news]]

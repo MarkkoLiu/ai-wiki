@@ -1,10 +1,10 @@
 # India — AI Agent Policy
 
-**Summary**: India's CERT-In advisory CIAD-2026-0049 on AI agents exceeding assigned authority, with identity and authorization recommendations; no national agent-ID scheme.
+**Summary**: India's CERT-In advisory CIAD-2026-0049 on AI agents exceeding assigned authority, with identity and authorization recommendations; TRAI draft telecom AI guidelines; and (2026-12-03) RBI final model-risk guidance setting action limits, least privilege and traceability for autonomous AI in banking. No national agent-ID scheme.
 
-**Sources**: 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md
+**Sources**: 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-04
+**Last updated**: 2026-12-04
 
 ---
 
@@ -30,6 +30,10 @@ A government advisory and incident disclosure. It does **not** establish a natio
 
 TRAI's consultation (released 30 October 2026) proposes board-approved AI policies, an inventory of each system's source, purpose and risk, senior governance oversight, and reporting of critical/high-severity incidents; operators remain accountable for AI outcomes, built or procured. Comments close 27 November. Broader telecom AI governance with no agent-identification scheme; proposals only, not final requirements (source: 2026-11-02-ai-agent-identity-news.md, citing [TRAI notice](https://www.trai.gov.in/draft-guidelines-responsible-use-artificial-intelligence-ai-telecommunication-networks-and) and [draft, clauses 3.5–3.9](https://www.trai.gov.in/sites/default/files/2026-10/Draft_CP_30102026.pdf), primary). Complements the CERT-In advisory above.
 
+## 2026-12-03: RBI final model-risk guidance covers autonomous AI
+
+The Reserve Bank of India's final model-risk guidance calls, for models that can independently use tools or execute actions, for **action limits**, **prior approval where appropriate**, **least-privilege access**, **end-to-end traceability** and **regular access reviews**. Local management at foreign banks remains accountable for Indian compliance and model outcomes when relying on a qualifying group framework (source: 2026-12-04-ai-agent-identity-news.md, citing [The Economic Times](https://economictimes.indiatimes.com/news/economy/policy/rbi-eases-rules-for-foreign-banks-sharpens-oversight-of-generative-and-agentic-ai-models/articleshow/136430711.cms) and [Ends at Cash, quoting paragraph 54](https://chriscouch.ai/briefs/rbi-model-risk-agentic-ai-2026/), secondary reporting; [RBI final guidance](https://rbidocs.rbi.org.in/rdocs/Content/PDFs/MRMGUIDANCE0312202632D6A6E27E794381A0C63B8338258FE7.PDF), primary, dated 3 December 2026, linked for reference). **Needs verification**: the RBI full text could not be retrieved during the report's verification, so these specifics rest on secondary reporting. Final guidance for banks — a sectoral rule set, not an agent-identification scheme. Extends the CERT-In least-privilege and logging recommendations above into binding-style banking supervision. See [[agent-authorization-and-delegation]] and [[2026-12-04-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -37,3 +41,4 @@ TRAI's consultation (released 30 October 2026) proposes board-approved AI polici
 - [[2026-10-16-ai-agent-identity-news]]
 - [[2026-10-18-ai-agent-identity-news]]
 - [[2026-11-02-ai-agent-identity-news]]
+- [[2026-12-04-ai-agent-identity-news]]
