@@ -2,9 +2,9 @@
 
 **Summary**: The technical standards layer beneath national policy — runtime control, agent discovery, workload identity, and delegation protocols — and the recurring finding that discovery, identity, authorization, and accountability are distinct layers that are often conflated.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-07
 
 ---
 
@@ -162,6 +162,14 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - **OECD.AI on G7 HAIP 2.0 reports (1 Dec)**: 8 of 26 organisations building or deploying agents assess risks from interactions among agents; 5 describe how they monitor them; some use distinct identities and permissions per agent (source: 2026-12-02-ai-agent-identity-news.md, citing [OECD.AI — Early findings from HAIP 2.0](https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework), primary analysis of voluntary self-reports).
 - **Korea agent-payments pilot (1 Dec)** aims at shared authentication/approval specifications (source: 2026-12-03-ai-agent-identity-news.md, citing [Yonhap News Agency](https://www.yna.co.kr/view/AKR20261202082600017?section=economy/all), secondary). See [[south-korea-ai-agent-policy]].
 
+## 2026-12-07: agent passport draft; session-scoped authorization rev. 02; TIP v1.12
+
+- **draft-le-agent-passport-03 (individual Internet-Draft, dated 5 Dec)**: signed passport binding agent key and software build to an accountable controller; narrowing delegation receipts; audit distinguishes confirmed from stale revocation status ((source: 2026-12-07-ai-agent-identity-news.md, citing [revision 03](https://www.ietf.org/archive/id/draft-le-agent-passport-03.html) and [Datatracker history](https://datatracker.ietf.org/doc/draft-le-agent-passport/history/), primary). Intended Standards Track; individual proposal only.
+- **draft-pandey-agent-identity rev. 02 (6 Dec)**: sponsor-bound sessions; per-call check against agent ∩ sponsor ∩ session permissions; informational ((source: 2026-12-07-ai-agent-identity-news.md, citing [Datatracker](https://datatracker.ietf.org/doc/draft-pandey-agent-identity/), primary). Revises the November proposal promoted on the WIMSE list ([[2026-11-26-ai-agent-identity-news]]).
+- **TIP for AI Agents v1.12 (6 Dec)**: adds separate-device approval per high-risk action, following v1.10 (above); registration and client-side approval pending ((source: 2026-12-07-ai-agent-identity-news.md, citing [The AI Lab](https://theailab.org/whitepaper/tip-for-ai-agents), primary). Publisher-led, not a recognized standard.
+- **WEF "Unit of Governance"** names cross-organizational revocation as an open question — echoing the chain-wide revocation gap in the OAuth delegation gap analysis (2026-11-30 above) ((source: 2026-12-07-ai-agent-identity-news.md, citing [WEF](https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf#page=3), primary).
+- Detailed entries on [[research]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -199,3 +207,4 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - [[2026-12-02-ai-agent-identity-news]]
 - [[2026-12-03-ai-agent-identity-news]]
 - [[south-korea-ai-agent-policy]]
+- [[2026-12-07-ai-agent-identity-news]]

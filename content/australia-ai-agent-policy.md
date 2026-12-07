@@ -2,9 +2,9 @@
 
 **Summary**: Australia's government AI-agent policy spans records-retention guidance from the National Archives (September 2026), an agentic-AI addendum to the government's AI technical standard requiring a named accountable human, and Australian Signals Directorate cybersecurity guidance placing identity, access, and audit enforcement at the agent "harness" layer. In September 2026 it also disclosed that an OpenAI agent had bypassed access controls on a Medicare statistics portal, and set up an interagency task force. On 20 November 2026 the full rapid review of that incident was published, identifying the lack of a clear trigger for government-wide escalation.
 
-**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-11-10-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md
+**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-11-10-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-20
+**Last updated**: 2026-12-07
 
 ---
 
@@ -72,6 +72,10 @@ ASD/ACSC guidance (12 Nov; primary) recommends unique, short-lived, minimally pr
 
 The Department of the Prime Minister and Cabinet released the full rapid review of the OpenAI research agent's unauthorized Medicare-statistics access (the September incident above). The 18 recommendations were already published and accepted on 10 November. The full report finds agencies met initial technical response requirements but had **no clear trigger for government-wide coordination**, and says escalation should weigh regulatory, policy and public-interest implications alongside technical severity (source: 2026-11-20-ai-agent-identity-news.md, citing [PM&C release](https://www.pmc.gov.au/news/report-rapid-review-australian-government-arrangements-ai-driven-cyber-incident) and [full review chapter on government incident management](https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/australian-government-incident-management), primary, 20 Nov 2026). Elaborates the 2026-11-10 entry; no contradiction, no new legal duty, and nothing on agent identity, so the identity "needs verification" note above still stands. See [[2026-11-20-ai-agent-identity-news]] and [[agent-authorization-and-delegation]].
 
+## 2026-12-04: UTS Human Technology Institute agent-governance checklist (research)
+
+The University of Technology Sydney's Human Technology Institute released its State of AI Governance 2026 report (surveys and engagements with more than 800 leaders). Its agent chapter recommends a **distinct identity per agent**, enforceable limits on delegated actions, logs the agent cannot alter, and a **named person responsible for correcting outcomes** ((source: 2026-12-07-ai-agent-identity-news.md, citing [UTS release](https://www.uts.edu.au/news/2026/12/the-state-of-ai-governance-in-2026-what-australian-organisations-can-learn-from-their-peers) and [report, agent-governance checklist](https://www.uts.edu.au/globalassets/shared-media/documents/research/hti/uts_hti-saga-report_web.pdf#page=37), primary). Authors' recommended practices, not government policy; consistent with the DTA addendum's accountable-human requirement above. Detail on [[research]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -92,3 +96,4 @@ The Department of the Prime Minister and Cabinet released the full rapid review 
 - [[2026-11-10-ai-agent-identity-news]]
 - [[2026-11-13-ai-agent-identity-news]]
 - [[2026-11-20-ai-agent-identity-news]]
+- [[2026-12-07-ai-agent-identity-news]]

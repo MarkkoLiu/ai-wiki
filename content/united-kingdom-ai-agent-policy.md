@@ -2,9 +2,9 @@
 
 **Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation.
 
-**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md
+**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-07
 
 ---
 
@@ -121,6 +121,10 @@ Economic Secretary Lucy Rigby's TechUK speech (delivered 25 Nov, published 26 No
 
 The FCA published examples for firms and agent providers. **Good practice**: explicit, revocable consent; transaction limits; a way to stop the agent; clear information on what revocation means for a transaction under way; checking an agent's identity and mandate; recording authority and actions for traceability; clarifying liability and redress. **Poor practice**: agents instructing payments without consent being considered; agents disguising their identity; agents accessing accounts through customers' security credentials — identifying an agent is not treated as sufficient authorization (source: 2026-12-01-ai-agent-identity-news.md, citing [FCA — Personal AI agents: good practice and areas for improvement](https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents), primary). Illustrates existing requirements; **no new requirements**; publication time not given. Concrete follow-on to the 2026-11-24 FCA expectations above — a progression, not a contradiction. See [[agent-authorization-and-delegation]] and [[2026-12-01-ai-agent-identity-news]].
 
+## 2026-12-01: GDS advisory panel — personal AI agents increasing demand on public services
+
+At the 1 December meeting of the Government Digital Service's Responsible AI Advisory Panel (summary released 4 Dec), the government's chief AI officer said people using personal AI agents are increasing demand on public services; the panel also discussed clearer accountability for AI across government ((source: 2026-12-07-ai-agent-identity-news.md, citing [meeting summary](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries/gds-responsible-ai-advisory-panel-summary-1-december-2026) and [publication log](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries), primary). Records discussion only; release hour unavailable. The public-sector counterpart to the FCA and DRCF personal-agent work above. See [[2026-12-07-ai-agent-identity-news]].
+
 ## Related pages
 
 
@@ -151,3 +155,4 @@ The FCA published examples for firms and agent providers. **Good practice**: exp
 - [[2026-11-26-ai-agent-identity-news]]
 - [[2026-11-27-ai-agent-identity-news]]
 - [[2026-12-01-ai-agent-identity-news]]
+- [[2026-12-07-ai-agent-identity-news]]

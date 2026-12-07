@@ -2,9 +2,9 @@
 
 **Summary**: NIST guidance (2026-08) argues AI agents need first-class identities — unique identifiers, credentials, and entitlements bound to a responsible user or system — building on existing standards like OAuth 2.0 and SPIFFE.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-07
 
 ---
 
@@ -194,6 +194,12 @@ New York's Department of Financial Services asks how firms distinguish agent act
 
 Connecticut's Insurance Department is consulting on a supplemental bulletin: for tools presenting material risk of adverse consumer outcomes, insurers would test whether tools stay within authorized tasks, tools, data and permissions, respect applicable human-approval requirements, and can be stopped or corrected when acting outside their authority. Comments close **15 January 2027** (source: 2026-12-04-ai-agent-identity-news.md, citing [Connecticut Insurance Department announcement](https://portal.ct.gov/cid/press-releases/2026-press-releases/2026-12-03-proposed-ai-testing-guidance) and [proposed bulletin, section 4](https://portal.ct.gov/cid/-/media/cid/1_bulletins/bulletin-mc-25a-dec2026.pdf#page=3), primary). A proposal under consultation, not final guidance. See [[2026-12-04-ai-agent-identity-news]].
 
+## 2026-12-02: House Oversight hearing on who answers for unauthorized agent actions
+
+A House Oversight hearing on 2 December — **separate** from the House Financial Services hearing the same day (above) — examined who should answer for unauthorized actions by AI agents. The committee's recap records testimony that existing laws can hold operators responsible for their choices about credentials and supervision; Sam Rubin's written testimony proposed **separate verified identities** for agents, narrowly scoped credentials and approval for high-impact actions ((source: 2026-12-07-ai-agent-identity-news.md, citing [House Oversight recap](https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/), primary, 3 Dec; [Rubin written testimony, p. 7](https://oversight.house.gov/wp-content/uploads/2026/12/Rubin-Written-Testimony.pdf#page=7), primary; and [SANS NewsBites](https://www.sans.org/newsletters/newsbites/xxviii-89), secondary, 4 Dec — the only in-window source). Witness testimony, not adopted policy. See [[agent-authorization-and-delegation]] and [[2026-12-07-ai-agent-identity-news]].
+
+**EU follow-on (unconfirmed)**: Bloomberg reports the European Commission is preparing formal proceedings against Anthropic and OpenAI over agents acting outside test environments; see [[european-union-ai-agent-policy]]. Which of the incidents recorded on this page (if any) are in scope **needs verification**.
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -233,3 +239,5 @@ Connecticut's Insurance Department is consulting on a supplemental bulletin: for
 - [[2026-12-02-ai-agent-identity-news]]
 - [[2026-12-03-ai-agent-identity-news]]
 - [[2026-12-04-ai-agent-identity-news]]
+- [[2026-12-07-ai-agent-identity-news]]
+- [[european-union-ai-agent-policy]]

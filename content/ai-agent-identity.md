@@ -2,9 +2,9 @@
 
 **Summary**: The emerging concept of giving AI agents their own verifiable digital identity — separate from, but bound to, the human, company, or institution they act for — so their actions can be scoped, authorized, and audited.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-07
 
 ---
 
@@ -132,6 +132,13 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - **Distinguishing agent actions from human actions (New York DFS RFI)**: the regulator asks how firms tell agent actions apart from human ones and keep evidence of consumer authorization — an identification question framed through authorization (source: 2026-12-04-ai-agent-identity-news.md, citing [DFS request for information](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI) and [DFS announcement](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203), primary). See [[united-states-ai-agent-policy]] and [[agent-authorization-and-delegation]].
 - **Estonia**: no change; bill 1092 SE still sent to first reading (source: 2026-12-04-ai-agent-identity-news.md).
 
+## Update 2026-12-07
+
+- **Distinct identity per agent, bound to an accountable controller**: recommended by the UTS Human Technology Institute agent checklist (Australia) and US House Oversight written testimony ("separate verified identities"), and specified technically in the agent-passport Internet-Draft, which binds an agent's key and software build to its controller ((source: 2026-12-07-ai-agent-identity-news.md, citing [UTS report](https://www.uts.edu.au/globalassets/shared-media/documents/research/hti/uts_hti-saga-report_web.pdf#page=37), [Rubin written testimony](https://oversight.house.gov/wp-content/uploads/2026/12/Rubin-Written-Testimony.pdf#page=7) and [draft-le-agent-passport-03](https://www.ietf.org/archive/id/draft-le-agent-passport-03.html), primary). See [[research]], [[united-states-ai-agent-policy]], [[australia-ai-agent-policy]].
+- **Keys outside the agent**: Radanliev's post-quantum design keeps principal and issuer keys out of the agent's control ((source: 2026-12-07-ai-agent-identity-news.md, citing [Frontiers in Blockchain](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2026.1905568/pdf#page=1), primary).
+- **EU**: first EU-level items recorded — see [[european-union-ai-agent-policy]].
+- **Estonia**: no change; bill 1092 SE still sent to first reading ((source: 2026-12-07-ai-agent-identity-news.md).
+
 ## Related pages
 
 - [[agent-standards-and-interoperability]]
@@ -175,3 +182,5 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - [[2026-12-03-ai-agent-identity-news]]
 - [[south-africa-ai-agent-policy]]
 - [[2026-12-04-ai-agent-identity-news]]
+- [[2026-12-07-ai-agent-identity-news]]
+- [[european-union-ai-agent-policy]]

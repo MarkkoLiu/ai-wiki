@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-07 (ingest of 2026-12-07)
+
+**Source ingested**: `raw/2026-12-07-ai-agent-identity-news.md` (Monday; has research section). Window 4 Dec 09:00 to 7 Dec 09:00 Helsinki — follows on cleanly from the 12-04 report's cutoff.
+
+**Pages created**: `wiki/2026-12-07-ai-agent-identity-news.md`; `wiki/european-union-ai-agent-policy.md` (new page — EU and Ireland not previously covered; Estonia keeps its own page).
+
+**Pages updated**: `united-states-ai-agent-policy.md` (2 Dec House Oversight hearing on accountability for unauthorized agent actions), `united-kingdom-ai-agent-policy.md` (GDS Responsible AI Advisory Panel, 1 Dec), `australia-ai-agent-policy.md` (UTS HTI agent-governance checklist), `research.md` (ten items), `agent-standards-and-interoperability.md` (agent-passport draft rev. 03, Pandey draft rev. 02, TIP v1.12), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no-change note), `index.md`.
+
+**Contradictions / corrections**: none. The House Oversight hearing is distinct from the same-day House Financial Services hearing recorded 2026-12-03. Pandey rev. 02 and TIP v1.12 are progressions of versions already noted (2026-11-26, 2026-11-30). The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; bill 1092 SE still sent to first reading. *Gaps*: the European Commission probes rest on Bloomberg's anonymous-source reporting with no Commission announcement at cutoff, and which agent incidents are in scope is unstated — **needs verification**; DPC, GDS and SANS release hours unavailable; Ma et al. repository findings flagged by the report for verification.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-04 (ingest of 2026-12-04)
 
 **Source ingested**: `raw/2026-12-04-ai-agent-identity-news.md` (Friday; no research section). Window 3 Dec 18:35:42 to 4 Dec 09:00 Helsinki — follows on cleanly from the 12-03 report's coverage end.

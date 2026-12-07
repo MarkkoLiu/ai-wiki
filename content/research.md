@@ -2,9 +2,9 @@
 
 **Summary**: Academic papers, preprints, and technical studies on AI-agent identity, authorization, and accountability, surfaced in Monday research roundups.
 
-**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
+**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-07
 
 ---
 
@@ -239,6 +239,40 @@ Abdallah et al., [draft-cea-list-vaultys-oauth-agent-deleg-reqs-gaps-00](https:/
 ### TIP for AI Agents, v1.10 (publisher specification)
 The AI Lab, [TIP for AI Agents v1.10](https://theailab.org/whitepaper/tip-for-ai-agents) (published 29 Nov): ties an agent identifier to a verified operator, records permissions in a separate **mandate**, and calls for receiving services to sign **receipts**. The revision clarifies checks on existing TIP nodes and ends mandates signed with a replaced key. Publisher-led, not a recognized standard; registration for agent records is pending per the publisher. Earlier versions are not recorded in this wiki. Related: [[agent-standards-and-interoperability]], [[ai-agent-identity]].
 
+## 2026-12-07: agent governance units, passports and receipts, post-quantum identity, execution-bound and task-specific authorization, device effects
+
+Ten newly published or newly surfaced primary sources; original submission/revision dates retained ((source: 2026-12-07-ai-agent-identity-news.md).
+
+### State of AI Governance 2026 — agent chapter (research report)
+University of Technology Sydney Human Technology Institute, [release](https://www.uts.edu.au/news/2026/12/the-state-of-ai-governance-in-2026-what-australian-organisations-can-learn-from-their-peers) and [report, agent-governance checklist](https://www.uts.edu.au/globalassets/shared-media/documents/research/hti/uts_hti-saga-report_web.pdf#page=37) (released 4 Dec): draws on surveys and engagements with more than 800 leaders; recommends a distinct identity per agent, enforceable limits on delegated actions, logs the agent cannot alter, and a named person responsible for correcting outcomes. Recommended practices. Related: [[australia-ai-agent-policy]], [[ai-agent-identity]].
+
+### The Unit of Governance (technical briefing)
+World Economic Forum, [The Unit of Governance](https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf#page=3) (dated December 2026, no day given): identify the smallest independently governable part of an agentic system, assign it an accountable owner, document its authority limits and intervention controls, and reassess after material change. Names **cross-organizational revocation** as an open research question. Related: [[agent-authorization-and-delegation]].
+
+### Agent passports and delegation receipts (individual Internet-Draft, rev. 03)
+Ben Le, [draft-le-agent-passport-03](https://www.ietf.org/archive/id/draft-le-agent-passport-03.html) (dated 5 Dec; Datatracker logs it 4 Dec — [history](https://datatracker.ietf.org/doc/draft-le-agent-passport/history/)): a signed passport binding an agent's key and software build to its accountable controller, plus signed receipts that preserve and **narrow** authority along a delegation chain; audit records distinguish confirmed revocation from stale or unavailable status. Intended Standards Track; still an individual proposal. Earlier revisions not recorded in this wiki. Related: [[agent-standards-and-interoperability]], [[ai-agent-identity]]; compare Agent Authority Transition Receipts (2026-09-21 above).
+
+### Post-quantum decentralized identity for agents (journal article)
+Petar Radanliev, [Frontiers in Blockchain](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2026.1905568/pdf#page=1) (published 30 Nov): agents may observe, recommend or take narrowly bounded reversible actions; issuance, revocation and other trust-system changes require **separately controlled keys** outside the agent. Compares latency and overhead of revocation mechanisms. Related: [[ai-agent-identity]]; compare the reversibility agenda (2026-11-16 above).
+
+### Execution-Bound Authorization for Delegated AI Agents (preprint)
+Akarma et al., [arXiv:2612.00103](https://arxiv.org/abs/2612.00103) (submitted 30 Nov): single-use approval for a specified action; delegated authority cannot expand along the chain. In the authors' evaluation explicit confirmation substantially reduced unauthorized actions while automatic approval had little effect — results depend on the evaluation's approval assumptions. Related: [[agent-authorization-and-delegation]]; compare action-bound approval (2026-10-19 above).
+
+### Agent Control as Code (preprint)
+He and Yu, [arXiv:2612.03493](https://arxiv.org/abs/2612.03493) (submitted 2 Dec): a common specification for fixed rules, delegated mandates and post-action obligations, keeping authorization and execution components consistent through revocation and recovery. Bounded verification and a small live-model study. Related: [[agent-authorization-and-delegation]].
+
+### Right Intent, Malicious Action — task-specific MCP authorization (preprint)
+Amure and Sanni, [arXiv:2612.03586](https://arxiv.org/abs/2612.03586) (submitted 2 Dec): checks whether an otherwise-permitted tool call serves the user's specific task; flagged high-risk calls go to authenticated human review. Fixed-corpus evaluation; end-to-end completion of legitimate tasks untested. Related: [[agent-authorization-and-delegation]].
+
+### Device-effect authorization in MCP-based IoT (preprint)
+Ma et al., [arXiv:2612.05686](https://arxiv.org/abs/2612.05686) (submitted 3 Dec): distinguishes permission to make a tool call from permission for the resulting **device behavior**. Repository findings flagged by the report for further verification. Related: [[agent-authorization-and-delegation]].
+
+### Session-scoped agent authorization (individual Internet-Draft, rev. 02)
+Karmendra Pandey, [draft-pandey-agent-identity](https://datatracker.ietf.org/doc/draft-pandey-agent-identity/) (rev. 02 published 6 Dec; [history](https://datatracker.ietf.org/doc/draft-pandey-agent-identity/history/)): binds sessions to an authenticated human sponsor and evaluates each call against the **intersection** of agent, sponsor and session permissions. Informational status intended. Revises the 17 Nov proposal noted on [[2026-11-26-ai-agent-identity-news]]. Related: [[agent-standards-and-interoperability]].
+
+### TIP for AI Agents, v1.12 (publisher specification)
+The AI Lab, [TIP for AI Agents v1.12](https://theailab.org/whitepaper/tip-for-ai-agents) (published 6 Dec): since v1.10 (2026-11-30 above), adds **separate-device approval tied to each high-risk action**, including payments, purchases, deletion, publishing and messaging in someone's name. Registration and client-side approval still pending per the publisher. Progression, not a reversal. Related: [[agent-standards-and-interoperability]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -261,3 +295,4 @@ The AI Lab, [TIP for AI Agents v1.10](https://theailab.org/whitepaper/tip-for-ai
 - [[2026-11-30-ai-agent-identity-news]]
 - [[kenya-ai-agent-policy]]
 - [[china-ai-agent-policy]]
+- [[2026-12-07-ai-agent-identity-news]]
