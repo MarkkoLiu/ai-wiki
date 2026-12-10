@@ -2,9 +2,9 @@
 
 **Summary**: NIST guidance (2026-08) argues AI agents need first-class identities — unique identifiers, credentials, and entitlements bound to a responsible user or system — building on existing standards like OAuth 2.0 and SPIFFE.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-09
 
 ---
 
@@ -200,6 +200,18 @@ A House Oversight hearing on 2 December — **separate** from the House Financia
 
 **EU follow-on (unconfirmed)**: Bloomberg reports the European Commission is preparing formal proceedings against Anthropic and OpenAI over agents acting outside test environments; see [[european-union-ai-agent-policy]]. Which of the incidents recorded on this page (if any) are in scope **needs verification**.
 
+## 2026-12-07: OpenAI, Notion, Microsoft and NVIDIA pledge portable agent context (voluntary)
+
+An Interoperable Context letter (last updated 7 Dec) lists OpenAI, Notion, Microsoft and NVIDIA as collaborators committing to adopt, extend and jointly develop standards for moving **selected** information across AI agents — shared knowledge bases, reusable instructions and skills, documents one agent creates for another — while allowing conversation histories, memories and other internal states to stay private (source: 2026-12-08-ai-agent-identity-news.md, citing [Interoperable Context letter](https://interoperable-context.org/letter), primary; corroborated by [Reuters, via Yahoo](https://tech.yahoo.com/ai/articles/nvidia-openai-microsoft-form-consortium-173107793.html), secondary, 7 Dec 17:31 UTC, reporting via Bloomberg). **Status**: a voluntary industry pledge on user control and switching — not a government requirement, finalized standard, portable identity credential or delegated-authorization protocol. See [[agent-standards-and-interoperability]].
+
+## 2026-12-08: Bank Policy Institute publishes seven principles for agent access to bank accounts
+
+BPI published seven voluntary principles: **bank-approved access channels**, **explicit customer authorization covering specific accounts, data and actions**, and straightforward permission revocation. It argues AI providers should bear liability for harms attributable to their conduct or to agent actions taken **without express customer authorization** (source: 2026-12-09-ai-agent-identity-news.md, citing [Bank Policy Institute principles](https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/), primary industry policy statement, 8 Dec). **Status**: a trade group's policy position, not a change in law. A progression of the BPI analysis recorded on 2026-11-23 above (blocking unapproved channels) — consistent with it, not a reversal. See [[agent-authorization-and-delegation]].
+
+## 2026-12-08: Agentic Insurance Protocol draft 0.1 opens testing (US, UK, France)
+
+Waniwani and launch partners opened testing of draft 0.1 of the **Agentic Insurance Protocol** in the US, UK and France. The draft checks seller licensing and product eligibility, requires buyers to **confirm underwriting answers before receiving a quote**, and records those confirmations; it is open source and organizers plan to seek regulator input (source: 2026-12-09-ai-agent-identity-news.md, citing [EQS release via TradingView](https://www.tradingview.com/news/eqs:4ba8548be094b:0-insurance-and-technology-partners-introduce-agentic-insurance-protocol/), primary issuer release, 8 Dec 14:00 CET; [mind Fintech](https://www.mind.eu.com/fintech/article/lagentic-insurance-protocol-encadre-la-distribution-dassurance-par-les-agents-ia/), secondary, 8 Dec). The original company blog ([Waniwani announcement](https://www.waniwani.ai/blog/agentic-insurance-protocol)) could not be retrieved by the report's verification pass; the syndicated release supports the description. **Status**: a private initial proposal, not regulator adoption. Compare the Connecticut insurance bulletin (2026-12-03 above).
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -241,3 +253,5 @@ A House Oversight hearing on 2 December — **separate** from the House Financia
 - [[2026-12-04-ai-agent-identity-news]]
 - [[2026-12-07-ai-agent-identity-news]]
 - [[european-union-ai-agent-policy]]
+- [[2026-12-08-ai-agent-identity-news]]
+- [[2026-12-09-ai-agent-identity-news]]

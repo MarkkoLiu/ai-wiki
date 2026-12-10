@@ -2,9 +2,9 @@
 
 **Summary**: The technical standards layer beneath national policy — runtime control, agent discovery, workload identity, and delegation protocols — and the recurring finding that discovery, identity, authorization, and accountability are distinct layers that are often conflated.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-09
 
 ---
 
@@ -170,6 +170,13 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - **WEF "Unit of Governance"** names cross-organizational revocation as an open question — echoing the chain-wide revocation gap in the OAuth delegation gap analysis (2026-11-30 above) ((source: 2026-12-07-ai-agent-identity-news.md, citing [WEF](https://reports.weforum.org/docs/The_Unit_of_Governance_2026.pdf#page=3), primary).
 - Detailed entries on [[research]].
 
+## 2026-12-07 to 2026-12-08: portable agent context pledge; Eclipse AI Registry; Agentic Insurance Protocol draft
+
+- **Interoperable Context letter (OpenAI, Notion, Microsoft, NVIDIA; updated 7 Dec)**: commitment to develop standards for moving selected information (knowledge bases, instructions, skills, agent-to-agent documents) across agents, with memories and internal state allowed to stay private (source: 2026-12-08-ai-agent-identity-news.md, citing [Interoperable Context letter](https://interoperable-context.org/letter), primary; [Reuters, via Yahoo](https://tech.yahoo.com/ai/articles/nvidia-openai-microsoft-form-consortium-173107793.html), secondary). Voluntary; no identity credential or authorization protocol. See [[united-states-ai-agent-policy]].
+- **Eclipse Foundation AI Registry (beta, 8 Dec)**: registry of MCP servers, skills, plugins, A2A agents and sandbox extensions with provenance and **pluralistic trust** — each organization picks whose approval decisions to recognize (source: 2026-12-09-ai-agent-identity-news.md, citing [Eclipse Foundation announcement](https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and), primary). Component discovery and trust, distinct from agent identity — consistent with this page's recurring discovery-vs-identity distinction. See [[european-union-ai-agent-policy]].
+- **Agentic Insurance Protocol draft 0.1 (8 Dec)**: open-source, domain-specific protocol (licensing/eligibility checks, recorded buyer confirmations), joining EMVCo-style payments work as a sector-specific effort (source: 2026-12-09-ai-agent-identity-news.md, citing [EQS release via TradingView](https://www.tradingview.com/news/eqs:4ba8548be094b:0-insurance-and-technology-partners-introduce-agentic-insurance-protocol/), primary issuer release). Private proposal.
+- **Japan Gennai agent standard** is a platform governance standard, not an interoperability standard (source: 2026-12-09-ai-agent-identity-news.md, citing [Digital Agency announcement and standard](https://www.digital.go.jp/policies/genai/agent-safety-standard)). See [[japan-ai-agent-policy]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -208,3 +215,7 @@ Chris Hood's individual Internet-Draft proposes a profile for carrying OAuth 2.0
 - [[2026-12-03-ai-agent-identity-news]]
 - [[south-korea-ai-agent-policy]]
 - [[2026-12-07-ai-agent-identity-news]]
+- [[european-union-ai-agent-policy]]
+- [[japan-ai-agent-policy]]
+- [[2026-12-08-ai-agent-identity-news]]
+- [[2026-12-09-ai-agent-identity-news]]

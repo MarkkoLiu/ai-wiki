@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-09 (catch-up ingest of 2026-12-08 and 2026-12-09)
+
+**Sources ingested**: `raw/2026-12-08-ai-agent-identity-news.md` (Tuesday; window 7 Dec 09:00 to 8 Dec 09:14 Helsinki) and `raw/2026-12-09-ai-agent-identity-news.md` (Wednesday; window 8 Dec 09:14 to 9 Dec 09:02). No research sections. Windows follow on cleanly from the 12-07 cutoff.
+
+**Pages created**: `wiki/2026-12-08-ai-agent-identity-news.md`, `wiki/2026-12-09-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `estonia-ai-agent-id.md` (12-08 no-change note; 12-09 Lightyear approval-gated assistant trading — company feature), `japan-ai-agent-policy.md` (JFTC G7 competition summary, Digital Agency Gennai agent standard, MUFG/NTT DATA trials; summary revised), `united-states-ai-agent-policy.md` (Interoperable Context pledge, BPI seven principles, Agentic Insurance Protocol), `european-union-ai-agent-policy.md` (France G7 summit, Eclipse AI Registry, insurance protocol in France; summary extended), `united-kingdom-ai-agent-policy.md` (insurance protocol testing), `agent-authorization-and-delegation.md`, `agent-standards-and-interoperability.md`, `ai-agent-identity.md`, `index.md`.
+
+**Contradictions / corrections**: none. BPI's 8 Dec principles are a progression of its 20–23 Nov analysis (consistent). The G7 competition summit is distinct from the G7 HAIP item (2026-12-02). The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; bill 1092 SE still sent to first reading. *Gaps*: JFTC and Interoperable Context release hours not given; Eclipse timestamp timezone unverified; Waniwani original blog not retrieved by the report (syndicated release used). The 12-09 report says it updated an already-existing 12-09 file; only the final file was ingested.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-07 (ingest of 2026-12-07)
 
 **Source ingested**: `raw/2026-12-07-ai-agent-identity-news.md` (Monday; has research section). Window 4 Dec 09:00 to 7 Dec 09:00 Helsinki — follows on cleanly from the 12-04 report's cutoff.
