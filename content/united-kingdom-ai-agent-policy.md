@@ -2,9 +2,9 @@
 
 **Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation.
 
-**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md
+**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-09
+**Last updated**: 2026-12-10
 
 ---
 
@@ -128,6 +128,11 @@ At the 1 December meeting of the Government Digital Service's Responsible AI Adv
 ## 2026-12-08: Agentic Insurance Protocol testing includes the UK
 
 Draft 0.1 of the private Agentic Insurance Protocol (seller licensing checks, buyer confirmation of underwriting answers before a quote, recorded confirmations) opened for testing in the UK, US and France; not regulator adoption (source: 2026-12-09-ai-agent-identity-news.md, citing [EQS release via TradingView](https://www.tradingview.com/news/eqs:4ba8548be094b:0-insurance-and-technology-partners-introduce-agentic-insurance-protocol/), primary issuer release, 8 Dec). Details on [[united-states-ai-agent-policy]].
+
+
+## 2026-12-09: CMA opens investigation into Meta blocking rival AI agents from WhatsApp
+
+The CMA opened an investigation into whether Meta abused a dominant position by blocking third-party AI assistants and agents from WhatsApp while giving its own Meta AI and Muse prominent access, and is **considering** interim measures that would let rival agents operate while it investigates (source: 2026-12-10-ai-agent-identity-news.md, citing [CMA case record](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk), primary, and [Associated Press](https://apnews.com/article/b3d5b051e1e6bf8b2bc9a96da98e96a0), secondary, both 9 Dec). **Status**: the alleged breach is under investigation — no infringement finding, and interim measures are not verified as imposed. Follows the CMA's 24 Nov Muse terms changes above (a further step, not a contradiction); compare the G7 competition authorities' discussion of agents as intermediaries on [[european-union-ai-agent-policy]]. See [[2026-12-10-ai-agent-identity-news]].
 
 ## Related pages
 

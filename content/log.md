@@ -4,6 +4,30 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-14 (ingest of 2026-12-11)
+
+**Source ingested**: `raw/2026-12-11-ai-agent-identity-news.md` (Friday; no research section). Window 10 Dec 09:16:28 to 11 Dec 09:04:04 Helsinki — follows on cleanly from the 12-10 cutoff; the file was generated 13 Dec and says it replaced an earlier 11 Dec edition (only the final file was ingested). No 2026-12-14 report present at run time.
+
+**Pages created**: `wiki/2026-12-11-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `estonia-ai-agent-id.md` (Riigikogu consultation letter on bill 1092 SE; LHV approval-gated assistant payments), `india-ai-agent-policy.md` (RBI voluntary financial-AI supply-chain guidance; summary extended), `united-states-ai-agent-policy.md` (House Homeland Security hearing testimony, AI INSIGHT Act), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `2026-12-10-ai-agent-identity-news.md` (forward link only), `index.md`.
+
+**Contradictions / corrections**: none. The consultation letter is a procedural step consistent with bill 1092 SE being sent to first reading; the 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand. RBI's 10 Dec voluntary guidance is separate from its 3 Dec model-risk guidance. *Gaps*: consultation letter contents and responses unverified; relation to the 12-10 unidentified register "opinion" unknown (**needs verification**); AI INSIGHT Act referenced as existing but never recorded in this wiki (**needs verification**); RBI and LHV release hours not given.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
+## 2026-12-10 (ingest of 2026-12-10)
+
+**Source ingested**: `raw/2026-12-10-ai-agent-identity-news.md` (Thursday; no research section). Window 9 Dec 09:02:14 to 10 Dec 09:16:28 Helsinki — follows on cleanly from the 12-09 cutoff.
+
+**Pages created**: `wiki/2026-12-10-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `united-kingdom-ai-agent-policy.md` (CMA investigation into Meta blocking rival agents from WhatsApp), `united-states-ai-agent-policy.md` (Waters/Pettersen FSOC letter; CLAIM Act introduction), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no-change note), `index.md`.
+
+**Contradictions / corrections**: none. The CMA investigation is a further step after its 24 Nov Muse terms statement, not a reversal; the FSOC letter is distinct from the 2 Dec House Financial Services hearing. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; bill 1092 SE still sent to first reading. *Gaps*: Riigikogu register shows one undated, unidentified opinion on bill 1092 SE — needs verification; CLAIM Act October discussion draft referenced as background but never recorded in this wiki; FSOC and CLAIM announcement hours not given; CMA interim measures only under consideration.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-09 (catch-up ingest of 2026-12-08 and 2026-12-09)
 
 **Sources ingested**: `raw/2026-12-08-ai-agent-identity-news.md` (Tuesday; window 7 Dec 09:00 to 8 Dec 09:14 Helsinki) and `raw/2026-12-09-ai-agent-identity-news.md` (Wednesday; window 8 Dec 09:14 to 9 Dec 09:02). No research sections. Windows follow on cleanly from the 12-07 cutoff.
