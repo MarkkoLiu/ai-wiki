@@ -2,9 +2,9 @@
 
 **Summary**: Academic papers, preprints, and technical studies on AI-agent identity, authorization, and accountability, surfaced in Monday research roundups.
 
-**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md
+**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-07
+**Last updated**: 2026-12-15
 
 ---
 
@@ -273,6 +273,25 @@ Karmendra Pandey, [draft-pandey-agent-identity](https://datatracker.ietf.org/doc
 ### TIP for AI Agents, v1.12 (publisher specification)
 The AI Lab, [TIP for AI Agents v1.12](https://theailab.org/whitepaper/tip-for-ai-agents) (published 6 Dec): since v1.10 (2026-11-30 above), adds **separate-device approval tied to each high-risk action**, including payments, purchases, deletion, publishing and messaging in someone's name. Registration and client-side approval still pending per the publisher. Progression, not a reversal. Related: [[agent-standards-and-interoperability]].
 
+## 2026-12-14: fiduciary duties, instruction-grounded approval, step-scoped permissions, authorization vs enforcement, permission-evaluation methodology
+
+Fourteenth Monday roundup. All are arXiv preprints (submission dates per arXiv); summaries rest on authors' abstracts, not reproduced experiments, and are not peer-reviewed findings (source: 2026-12-14-ai-agent-identity-news.md). See [[2026-12-14-ai-agent-identity-news]].
+
+### Fiduciary duties and accountability in AI delegation (preprint)
+Cheong et al., [arXiv:2612.11930](https://arxiv.org/abs/2612.11930) (submitted 7 Dec): reviews 62 sources; argues responsibility for an agent's actions depends on how much control the provider retains versus what the user can actually direct or oversee, and proposes studying when user reliance warrants protection. Related: [[agent-authorization-and-delegation]], [[ai-agent-identity]].
+
+### Escrow — checking an action's target against the user's instructions (preprint)
+Zheng et al., [arXiv:2612.15274](https://arxiv.org/abs/2612.15274) (submitted 9 Dec): a monitor that checks whether a proposed action's target follows from the user's instructions *before* the agent read untrusted content, asking for approval when it does not; authors report 15–19% fewer prompts than per-call approval in their benchmarks. Related: [[agent-authorization-and-delegation]].
+
+### SnapClaw — granting permissions one workflow step at a time (preprint)
+Wang et al., [arXiv:2612.16134](https://arxiv.org/abs/2612.16134) (submitted 10 Dec): an external controller grants only the permissions needed for the current step and revokes them before the next; a prototype testing whether time- and scope-limited access preserves legitimate task completion. Related: [[agent-authorization-and-delegation]].
+
+### Authorization Is Not Enforcement — leakage after a correct refusal (preprint)
+Yuhang Wang, Zhenxing Niu and Haichang Gao, [arXiv:2612.15113](https://arxiv.org/abs/2612.15113) (submitted 9 Dec): a shared agent can correctly recognise a request as unauthorized yet still leak protected information cached from an earlier authorized interaction; proposes Policy-Gated Prefill Value Routing and the L-Muse multi-user evaluation protocol. Improvements are experimental, not a general tenant-isolation guarantee. Related: [[agent-authorization-and-delegation]].
+
+### Evaluating Permission Control in LLM Agents — PermProbe (preprint)
+Yang Luo et al., [arXiv:2612.08592](https://arxiv.org/abs/2612.08592) (submitted 5 Dec; newly surfaced): systematizes 18 works, distinguishing **granted, authorized, needed and exercised** permissions, shows why benchmarks with different scopes cannot be compared directly, and proposes the PermProbe reference protocol. Measurement methodology, not an identity standard or deployed enforcement. Related: [[agent-authorization-and-delegation]], [[agent-standards-and-interoperability]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -296,3 +315,4 @@ The AI Lab, [TIP for AI Agents v1.12](https://theailab.org/whitepaper/tip-for-ai
 - [[kenya-ai-agent-policy]]
 - [[china-ai-agent-policy]]
 - [[2026-12-07-ai-agent-identity-news]]
+- [[2026-12-14-ai-agent-identity-news]]

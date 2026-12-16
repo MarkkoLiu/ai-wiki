@@ -34,6 +34,10 @@ Repeat New York information-request coverage; industry product launches; ANSSI a
 
 None. The CMA investigation follows the CMA's 24 Nov statement that Meta adjusted Muse's terms ([[2026-11-25-ai-agent-identity-news]]) — a further step, not a reversal. The FSOC letter is distinct from the 2 Dec House Financial Services hearing ([[2026-12-03-ai-agent-identity-news]]). The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand.
 
+## Later update
+
+2026-12-15: the CMA has since **imposed** the interim measures that this report described as only under consideration — see [[2026-12-15-ai-agent-identity-news]] and [[united-kingdom-ai-agent-policy]]. The status note here was accurate when written; the investigation still has no infringement finding.
+
 ## Related pages
 
 - [[estonia-ai-agent-id]]
@@ -43,3 +47,4 @@ None. The CMA investigation follows the CMA's 24 Nov statement that Meta adjuste
 - [[ai-agent-identity]]
 - [[2026-12-09-ai-agent-identity-news]]
 - [[2026-12-11-ai-agent-identity-news]]
+- [[2026-12-15-ai-agent-identity-news]]

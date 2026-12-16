@@ -1,10 +1,10 @@
 # United Kingdom: AI Agent Identity Policy
 
-**Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation.
+**Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation. On 14 December 2026 the CMA imposed binding interim directions requiring Meta to let third-party AI assistants and agents message UK WhatsApp users (investigation still open).
 
-**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md
+**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-10
+**Last updated**: 2026-12-15
 
 ---
 
@@ -134,6 +134,12 @@ Draft 0.1 of the private Agentic Insurance Protocol (seller licensing checks, bu
 
 The CMA opened an investigation into whether Meta abused a dominant position by blocking third-party AI assistants and agents from WhatsApp while giving its own Meta AI and Muse prominent access, and is **considering** interim measures that would let rival agents operate while it investigates (source: 2026-12-10-ai-agent-identity-news.md, citing [CMA case record](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk), primary, and [Associated Press](https://apnews.com/article/b3d5b051e1e6bf8b2bc9a96da98e96a0), secondary, both 9 Dec). **Status**: the alleged breach is under investigation — no infringement finding, and interim measures are not verified as imposed. Follows the CMA's 24 Nov Muse terms changes above (a further step, not a contradiction); compare the G7 competition authorities' discussion of agents as intermediaries on [[european-union-ai-agent-policy]]. See [[2026-12-10-ai-agent-identity-news]].
 
+## 2026-12-14: CMA imposes binding interim directions on WhatsApp access for AI agents
+
+The CMA has moved from *considering* interim measures (2026-12-09 above) to **imposing** them. Signed directions (17:30 GMT, 14 Dec) require Meta to let third-party general-purpose AI assistants and agents message users with UK (+44) numbers on terms, including charges, no less favourable than those that applied to other WhatsApp Business Platform businesses on 8 December. Platform terms must change within five working days; the relevant AI-provider restrictions may not be enforced in the meantime; a written compliance account is due within 15 working days (source: 2026-12-15-ai-agent-identity-news.md, citing [CMA case record](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk), updated 14 Dec, and [interim directions, paras 2–7 and signature](https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf), primary).
+
+- **Status update (not a contradiction)**: the 2026-12-09 note that interim measures were "not verified as imposed" was accurate when written and is now superseded on that single point — the measures are operative. What still stands: the investigation remains open and **no infringement finding** has been made. The directions concern platform access, not an agent-identity or delegation standard (source: 2026-12-15-ai-agent-identity-news.md). See [[2026-12-15-ai-agent-identity-news]].
+
 ## Related pages
 
 
@@ -166,3 +172,4 @@ The CMA opened an investigation into whether Meta abused a dominant position by 
 - [[2026-12-01-ai-agent-identity-news]]
 - [[2026-12-07-ai-agent-identity-news]]
 - [[2026-12-09-ai-agent-identity-news]]
+- [[2026-12-15-ai-agent-identity-news]]

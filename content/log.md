@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-15 (catch-up ingest of 2026-12-14 and 2026-12-15)
+
+**Sources ingested**: `raw/2026-12-14-ai-agent-identity-news.md` (Monday; research section present; window 11 Dec 09:04:04 to 14 Dec 09:05:40 Helsinki; report says it updated an existing Monday edition — only the final file was ingested) and `raw/2026-12-15-ai-agent-identity-news.md` (Tuesday; no research; window 14 Dec 09:05:40 to 15 Dec 09:12:13). Windows chain cleanly from the 12-11 cutoff.
+
+**Pages created**: `wiki/2026-12-14-ai-agent-identity-news.md`, `wiki/2026-12-15-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `estonia-ai-agent-id.md` (bill 1092 SE first reading scheduled 16 Dec; 12-15 no-change; summary), `australia-ai-agent-policy.md` (expanded ASD/ACSC joint guidance on careful adoption of agentic AI services), `united-arab-emirates-ai-agent-policy.md` (DFSA agent deployment), `united-kingdom-ai-agent-policy.md` (CMA interim WhatsApp directions imposed), `south-korea-ai-agent-policy.md` (government AI for All services; summary no longer says no Korean government item is covered), `research.md` (fourteenth Monday roundup: five preprints), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `2026-12-10-ai-agent-identity-news.md` (later-update note on CMA), `2026-12-11-ai-agent-identity-news.md` (forward link only), `index.md`.
+
+**Contradictions / corrections**: none overturning an existing claim. The 2026-12-10 UK status note that CMA interim measures were "not verified as imposed" is superseded on that single point by the 14 Dec signed directions (a progression; recorded on the UK page and as a later-update note on the 12-10 digest); the investigation still has no infringement finding. The ASD update expands a separate May publication and leaves the September harness guidance intact. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; bill 1092 SE's first reading is scheduled, not held. *Gaps*: the May 2026 original of the ASD/ACSC joint guidance was never recorded in this wiki; Korea's AI for All identity, consent and revocation controls unverified (**needs verification**); ministry weekly preview publication date not supplied.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-14 (ingest of 2026-12-11)
 
 **Source ingested**: `raw/2026-12-11-ai-agent-identity-news.md` (Friday; no research section). Window 10 Dec 09:16:28 to 11 Dec 09:04:04 Helsinki — follows on cleanly from the 12-10 cutoff; the file was generated 13 Dec and says it replaced an earlier 11 Dec edition (only the final file was ingested). No 2026-12-14 report present at run time.

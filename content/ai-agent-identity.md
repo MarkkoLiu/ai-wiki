@@ -2,9 +2,9 @@
 
 **Summary**: The emerging concept of giving AI agents their own verifiable digital identity — separate from, but bound to, the human, company, or institution they act for — so their actions can be scoped, authorized, and audited.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-11
+**Last updated**: 2026-12-15
 
 ---
 
@@ -158,6 +158,12 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - **Estonia**: the Riigikogu registered an outgoing consultation letter on agent-code bill 1092 SE (letter dated 9 Dec; contents unverified); bill still sent to first reading (source: 2026-12-11-ai-agent-identity-news.md, citing [Riigikogu consultation record](https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/44074e30-48c2-4668-9ab0-c82204eefdbe/)). See [[estonia-ai-agent-id]].
 - Other items (LHV, RBI) concern authority limits rather than identifiers — see [[agent-authorization-and-delegation]] and [[2026-12-11-ai-agent-identity-news]].
 
+## Update 2026-12-14 to 2026-12-15
+
+- **Estonia**: agent-code bill 1092 SE (person-linked agent code) is scheduled for first reading on 16 December — not yet held (source: 2026-12-14-ai-agent-identity-news.md, citing [Riigikogu advance agenda](https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-14-20-detsembrini-2/)). See [[estonia-ai-agent-id]].
+- **Australia**: expanded ASD/ACSC joint guidance now covers identity and access management for agentic AI services (voluntary) (source: 2026-12-14-ai-agent-identity-news.md, citing [updated joint guidance](https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services)). See [[australia-ai-agent-policy]].
+- Other items (DFSA deployment, CMA WhatsApp directions, Korea's AI for All, Monday research) concern oversight, access and authority rather than agent identifiers — see [[agent-authorization-and-delegation]], [[2026-12-14-ai-agent-identity-news]] and [[2026-12-15-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[agent-standards-and-interoperability]]
@@ -206,3 +212,5 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - [[japan-ai-agent-policy]]
 - [[2026-12-09-ai-agent-identity-news]]
 - [[2026-12-11-ai-agent-identity-news]]
+- [[2026-12-14-ai-agent-identity-news]]
+- [[2026-12-15-ai-agent-identity-news]]

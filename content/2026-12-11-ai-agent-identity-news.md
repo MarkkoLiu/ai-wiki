@@ -42,3 +42,4 @@ None. The consultation letter is a procedural step consistent with bill 1092 SE 
 - [[agent-authorization-and-delegation]]
 - [[ai-agent-identity]]
 - [[2026-12-10-ai-agent-identity-news]]
+- [[2026-12-14-ai-agent-identity-news]]
