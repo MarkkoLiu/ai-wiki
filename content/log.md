@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-16 (ingest of 2026-12-16)
+
+**Source ingested**: `raw/2026-12-16-ai-agent-identity-news.md` (Wednesday; no research section). Window 15 Dec 09:12:13 to 16 Dec 09:07:53 Helsinki — follows on cleanly from the 12-15 cutoff.
+
+**Pages created**: `wiki/2026-12-16-ai-agent-identity-news.md`; `wiki/canada-ai-agent-policy.md` (new country page — Canada previously appeared only in passing; the threat assessment is its first direct agent-accountability item).
+
+**Pages updated**: `united-kingdom-ai-agent-policy.md` (Narayan Commons statement on loss-of-control incident data and notification; bill said to await Royal Assent; summary extended), `south-korea-ai-agent-policy.md` (launch-day consent step; summary extended), `estonia-ai-agent-id.md` (no change at cutoff), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `2026-11-26-ai-agent-identity-news.md` (later-update note), `2026-12-15-ai-agent-identity-news.md` (forward link only), `index.md`.
+
+**Contradictions / corrections**: none overturning an existing claim. The 2026-11-26 UK status ("consideration of amendments continues") is superseded on the passage point by the minister's statement that the bill completed passage and awaits Royal Assent — a progression, resting on the minister's statement rather than the bill record. The Korean consent observation partly answers the 12-15 consent-flow gap. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand. *Gaps*: whether bill 1092 SE's first reading was held on 16 Dec is not yet recorded; Korea AI for All identity and revocation controls unverified; whether Canada's action plan contains agent-specific measures unverified (**needs verification**).
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-15 (catch-up ingest of 2026-12-14 and 2026-12-15)
 
 **Sources ingested**: `raw/2026-12-14-ai-agent-identity-news.md` (Monday; research section present; window 11 Dec 09:04:04 to 14 Dec 09:05:40 Helsinki; report says it updated an existing Monday edition — only the final file was ingested) and `raw/2026-12-15-ai-agent-identity-news.md` (Tuesday; no research; window 14 Dec 09:05:40 to 15 Dec 09:12:13). Windows chain cleanly from the 12-11 cutoff.

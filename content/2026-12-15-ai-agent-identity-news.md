@@ -42,3 +42,4 @@ None. The CMA interim directions supersede only the 10 December status note that
 - [[ai-agent-identity]]
 - [[2026-12-10-ai-agent-identity-news]]
 - [[2026-12-14-ai-agent-identity-news]]
+- [[2026-12-16-ai-agent-identity-news]]

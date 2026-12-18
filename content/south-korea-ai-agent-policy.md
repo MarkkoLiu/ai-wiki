@@ -1,10 +1,10 @@
 # South Korea: AI Agent Policy
 
-**Summary**: South Korea appears through SK Telecom's first AI Governance Report (26 October 2026), describing employee-ID-numbered agents with named human supervisors, and an industry pilot (agreement signed 1 December 2026) by Kakao Pay, the Korea Financial Telecommunications and Clearings Institute and others to test authentication and approval for AI-agent payments. On 14 December 2026 the government unveiled its state-backed “AI for All” agent services (benefits, certificates, reservations; secondary reporting) — a deployment, not an identity or authorization law.
+**Summary**: South Korea appears through SK Telecom's first AI Governance Report (26 October 2026), describing employee-ID-numbered agents with named human supervisors, and an industry pilot (agreement signed 1 December 2026) by Kakao Pay, the Korea Financial Telecommunications and Clearings Institute and others to test authentication and approval for AI-agent payments. On 14 December 2026 the government unveiled its state-backed “AI for All” agent services (benefits, certificates, reservations; secondary reporting) — a deployment, not an identity or authorization law. A launch-day test (15 Dec) observed a user-consent step before an agent-assisted train booking.
 
-**Sources**: 2026-10-26-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md
+**Sources**: 2026-10-26-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md, 2026-12-16-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-15
+**Last updated**: 2026-12-16
 
 ---
 
@@ -24,6 +24,12 @@ Yonhap (14 Dec, 17:14 KST; secondary) reports the unveiling of the government's 
 
 - **Status and limits**: a national, state-backed agent-service deployment acting on users' behalf — the first Korean government item on this page — but not an identity or authorization law. The report does not establish the identity checks, consent flow or revocation controls used (**needs verification**); availability of every function by 15 December was not independently confirmed (source: 2026-12-15-ai-agent-identity-news.md). See [[agent-authorization-and-delegation]] and [[2026-12-15-ai-agent-identity-news]].
 
+## 2026-12-15: launch-day test documents a consent step in train booking
+
+Korea JoongAng Daily (15 Dec, 21:33 KST; secondary) tested the AI for All services on launch day and found SK Telecom's A.ll displayed train options, then required the user to proceed with the reservation and **consent to sharing personal information with Korea Railroad Corporation** (source: 2026-12-16-ai-agent-identity-news.md, citing [Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/everyones-ai-puts-assistants-within-everyones-reach-but-are-they-worth-turning-to/13024914), secondary).
+
+- **Effect on the open question above**: partly answers the 2026-12-14 "consent flow" gap for one function of one service — the user, not the agent, completes the booking and gives data-sharing consent. Identity checks and revocation controls remain **unverified**. No contradiction. See [[2026-12-16-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -31,3 +37,4 @@ Yonhap (14 Dec, 17:14 KST; secondary) reports the unveiling of the government's 
 - [[2026-10-26-ai-agent-identity-news]]
 - [[2026-12-03-ai-agent-identity-news]]
 - [[2026-12-15-ai-agent-identity-news]]
+- [[2026-12-16-ai-agent-identity-news]]

@@ -2,9 +2,9 @@
 
 **Summary**: Dated digest of `raw/2026-11-26-ai-agent-identity-news.md` (Thursday; window 25 Nov 09:00 to 26 Nov 09:04 Helsinki). No new Estonia development (bill 1092 SE still listed as sent to first reading). UK: the Commons agreed (24 Nov) to the Lords' AI-agent loss-of-oversight clause in the Cyber Security and Resilience Bill after rejecting, 278–93, a bid to widen it to "autonomous systems"; the 25 Nov papers send two *other* amendments back to the Lords. No research section (Thursday).
 
-**Sources**: 2026-11-26-ai-agent-identity-news.md
+**Sources**: 2026-11-26-ai-agent-identity-news.md, 2026-12-16-ai-agent-identity-news.md (later-update note)
 
-**Last updated**: 2026-11-26
+**Last updated**: 2026-12-16
 
 ---
 
@@ -33,6 +33,10 @@ Not included (Thursday; research is Monday-only).
 
 None. The Commons vote advances the 26 Oct Lords amendment; only the amendment numbering differs (flagged above for verification).
 
+## Later update
+
+2026-12-15: the AI minister told the Commons the Cyber Security and Resilience Bill had completed parliamentary passage and was awaiting Royal Assent — a progression of the stage recorded here, not a contradiction (source: 2026-12-16-ai-agent-identity-news.md). See [[2026-12-16-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[estonia-ai-agent-id]]
@@ -41,3 +45,4 @@ None. The Commons vote advances the 26 Oct Lords amendment; only the amendment n
 - [[agent-standards-and-interoperability]]
 - [[2026-11-25-ai-agent-identity-news]]
 - [[2026-10-27-ai-agent-identity-news]]
+- [[2026-12-16-ai-agent-identity-news]]

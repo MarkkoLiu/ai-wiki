@@ -1,10 +1,10 @@
 # United Kingdom: AI Agent Identity Policy
 
-**Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation. On 14 December 2026 the CMA imposed binding interim directions requiring Meta to let third-party AI assistants and agents message UK WhatsApp users (investigation still open).
+**Summary**: The UK Cabinet Office responded to real-world incidents of AI agents exceeding operators' intentions with £115 million for an AI-agent incident-response capability, stronger sandboxing and monitoring, and review of whether statutory protections need to be clarified for autonomous systems. Separately, a National Commission into the Regulation of AI in Healthcare has published recommendations framing accountability as a system-wide obligation. On 14 December 2026 the CMA imposed binding interim directions requiring Meta to let third-party AI assistants and agents message UK WhatsApp users (investigation still open). On 15 December the AI minister said the Cyber Security and Resilience Bill — with its AI-agent loss-of-control clause — had completed passage and awaited Royal Assent.
 
-**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md
+**Sources**: 2026-09-09-ai-agent-identity-news.md, 2026-09-11-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-08-ai-agent-identity-news.md, 2026-10-09-ai-agent-identity-news.md, 2026-10-20-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-20-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-26-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md, 2026-12-16-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-15
+**Last updated**: 2026-12-16
 
 ---
 
@@ -140,6 +140,12 @@ The CMA has moved from *considering* interim measures (2026-12-09 above) to **im
 
 - **Status update (not a contradiction)**: the 2026-12-09 note that interim measures were "not verified as imposed" was accurate when written and is now superseded on that single point — the measures are operative. What still stands: the investigation remains open and **no infringement finding** has been made. The directions concern platform access, not an agent-identity or delegation standard (source: 2026-12-15-ai-agent-identity-news.md). See [[2026-12-15-ai-agent-identity-news]].
 
+## 2026-12-15: minister sets out loss-of-control plans; bill said to await Royal Assent
+
+In a Commons statement (15 Dec, 13:37 GMT), AI minister Kanishka Narayan said the government plans to use Cyber Security and Resilience Bill powers to require operators to **preserve incident data** and **alert affected organisations** when an agent malfunctions during a live incident, and described planned rules to reduce incident risk and gather evidence about loss of control in essential services. He said the bill had **completed parliamentary passage and was awaiting Royal Assent** (source: 2026-12-16-ai-agent-identity-news.md, citing [Commons statement in Hansard](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/ArtificialIntelligence), primary).
+
+- **Status update (not a contradiction)**: the 2026-11-26 status above ("consideration of amendments continues; no Royal Assent") is superseded on the passage point by the minister's statement; the report does not cite the bill record itself for this. What still stands: no Royal Assent yet, no regulations in force. The data-preservation and notification plans echo the 26 Oct Lords commitments (Amendment 70) — now stated as implementation plans. Concerns incident accountability, not agent identity. See [[2026-12-16-ai-agent-identity-news]].
+
 ## Related pages
 
 
@@ -173,3 +179,5 @@ The CMA has moved from *considering* interim measures (2026-12-09 above) to **im
 - [[2026-12-07-ai-agent-identity-news]]
 - [[2026-12-09-ai-agent-identity-news]]
 - [[2026-12-15-ai-agent-identity-news]]
+- [[canada-ai-agent-policy]]
+- [[2026-12-16-ai-agent-identity-news]]
