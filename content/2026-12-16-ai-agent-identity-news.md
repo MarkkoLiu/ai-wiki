@@ -14,7 +14,7 @@ The window opens at 09:12:13 on 15 December (cutoff of [[2026-12-15-ai-agent-ide
 
 ## Section 1 — Estonia
 
-No new relevant Estonia-related source was verified. Background only: the Riigikogu register still lists bill **1092 SE** (legal basis for a person-linked agent code) as sent to first reading, and the 16 December sitting was already in the advance agenda (published 11 Dec). The report's cutoff (09:07) precedes the sitting, so it says nothing about whether the reading took place (source: 2026-12-16-ai-agent-identity-news.md, citing [Riigikogu bill register](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) and [Riigikogu advance agenda](https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-14-20-detsembrini-2/), primary background). See [[estonia-ai-agent-id]].
+No new relevant Estonia-related source was verified. Background only: the Riigikogu register still lists bill **1092 SE** (legal basis for a person-linked agent code) as sent to first reading, and the 16 December sitting was already in the advance agenda (published 11 Dec). The report's cutoff (09:07) precedes the sitting, so it says nothing about whether the reading took place *(Later update, 2026-12-17: the first reading was completed on 16 December — see [[2026-12-17-ai-agent-identity-news]])* (source: 2026-12-16-ai-agent-identity-news.md, citing [Riigikogu bill register](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) and [Riigikogu advance agenda](https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-14-20-detsembrini-2/), primary background). See [[estonia-ai-agent-id]].
 
 ## Section 2 — Other countries
 
@@ -40,3 +40,4 @@ None. The UK minister's statement that the bill has completed passage updates th
 - [[ai-agent-identity]]
 - [[2026-12-15-ai-agent-identity-news]]
 - [[2026-11-26-ai-agent-identity-news]]
+- [[2026-12-17-ai-agent-identity-news]]

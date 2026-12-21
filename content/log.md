@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-18 (catch-up ingest of 2026-12-17 and 2026-12-18)
+
+**Sources ingested**: `raw/2026-12-17-ai-agent-identity-news.md` (Thursday; no research; window 16 Dec 09:07:53 to 17 Dec 09:08:47 Helsinki) and `raw/2026-12-18-ai-agent-identity-news.md` (Friday; no research; window 17 Dec 09:08:47 to 18 Dec 12:49:11). Windows chain cleanly from the 12-16 cutoff.
+
+**Pages created**: `wiki/2026-12-17-ai-agent-identity-news.md`, `wiki/2026-12-18-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `estonia-ai-agent-id.md` (first reading of bill 1092 SE completed 16 Dec, amendments due 4 Jan 2027; Tartu revocable-mandate opinion; 12-18 no change; summary), `united-kingdom-ai-agent-policy.md` (OfDIA delegated-authority blog; Lords debate and 2027 departmental trials; summary), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `agent-standards-and-interoperability.md` (OfDIA standards engagement), `2026-12-16-ai-agent-identity-news.md` (later-update note: first reading held), `index.md`.
+
+**Contradictions / corrections**: none overturning an existing claim. The 12-16 open question (whether the first reading was held) is answered — a progression, recorded as a later-update note on the 12-16 digest. The Tartu opinion's reliance on *isikukood* was checked against the 2026-09-08 correction and is not a conflict: it anchors mandates in the human's code rather than issuing codes to agents. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-16 (ingest of 2026-12-16)
 
 **Source ingested**: `raw/2026-12-16-ai-agent-identity-news.md` (Wednesday; no research section). Window 15 Dec 09:12:13 to 16 Dec 09:07:53 Helsinki — follows on cleanly from the 12-15 cutoff.
