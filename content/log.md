@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-21 (ingest of 2026-12-21)
+
+**Source ingested**: `raw/2026-12-21-ai-agent-identity-news.md` (Monday; research section present; window 18 Dec 12:49:11 to 21 Dec 09:05:04 Helsinki — chains cleanly from the 12-18 cutoff).
+
+**Pages created**: `wiki/2026-12-21-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `united-kingdom-ai-agent-policy.md` (Open Banking interim guidance; summary extended), `agent-authorization-and-delegation.md`, `agent-standards-and-interoperability.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change), `research.md` (fifteenth roundup: OpenAI Staying in the loop, Pandey rev. 03, Agent Identity Fabric), `index.md`.
+
+**Contradictions / corrections**: none. Open Banking's "liability unchanged" is consistent with prior UK positions; Pandey rev. 03 is a progression from rev. 02. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-18 (catch-up ingest of 2026-12-17 and 2026-12-18)
 
 **Sources ingested**: `raw/2026-12-17-ai-agent-identity-news.md` (Thursday; no research; window 16 Dec 09:07:53 to 17 Dec 09:08:47 Helsinki) and `raw/2026-12-18-ai-agent-identity-news.md` (Friday; no research; window 17 Dec 09:08:47 to 18 Dec 12:49:11). Windows chain cleanly from the 12-16 cutoff.

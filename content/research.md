@@ -2,9 +2,9 @@
 
 **Summary**: Academic papers, preprints, and technical studies on AI-agent identity, authorization, and accountability, surfaced in Monday research roundups.
 
-**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md
+**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-15
+**Last updated**: 2026-12-21
 
 ---
 
@@ -291,6 +291,19 @@ Yuhang Wang, Zhenxing Niu and Haichang Gao, [arXiv:2612.15113](https://arxiv.org
 
 ### Evaluating Permission Control in LLM Agents — PermProbe (preprint)
 Yang Luo et al., [arXiv:2612.08592](https://arxiv.org/abs/2612.08592) (submitted 5 Dec; newly surfaced): systematizes 18 works, distinguishing **granted, authorized, needed and exercised** permissions, shows why benchmarks with different scopes cannot be compared directly, and proposes the PermProbe reference protocol. Measurement methodology, not an identity standard or deployed enforcement. Related: [[agent-authorization-and-delegation]], [[agent-standards-and-interoperability]].
+
+## 2026-12-21: oversight vs understanding, chained delegation budgets, argument-level tool-call checks
+
+Fifteenth Monday roundup (work published in the week of 14 December). Summaries rest on the report's reading of the primary sources, not reproduced results (source: 2026-12-21-ai-agent-identity-news.md). See [[2026-12-21-ai-agent-identity-news]].
+
+### Staying in the loop — do researchers understand their agents' decisions? (company internal study)
+OpenAI, [Staying in the loop](https://openai.com/index/human-oversight-of-ai-research/) (18 Dec): 94 OpenAI researchers were asked about decisions their AI agents made in their own research sessions. They reported being unsure what the agent had done **43%** of the time; of 266 questions attempted, **45%** of answers were correct. Distinguishes having a human in the workflow from that person understanding the agent's decisions. Single organization — prevalence elsewhere not established (source: 2026-12-21-ai-agent-identity-news.md). Related: [[agent-authorization-and-delegation]], [[united-states-ai-agent-policy]].
+
+### Delegation limits follow the chain of agents (individual Internet-Draft, rev. 03)
+Karmendra Pandey, [draft-pandey-agent-identity-03, Appendix B](https://datatracker.ietf.org/doc/html/draft-pandey-agent-identity-03#appendix-B) (16 Dec): each child agent must stay within its parent's permitted tools, budget and time window; its spending counts against every upstream budget, so spawning several agents cannot multiply the original allowance; approvals become single-use. No IETF endorsement. Progression from rev. 02 (2026-12-07 above) (source: 2026-12-21-ai-agent-identity-news.md). Related: [[agent-authorization-and-delegation]], [[agent-standards-and-interoperability]].
+
+### Agent Identity Fabric — checking the arguments of each tool call (preprint)
+Vipin Rathi et al., [arXiv:2612.25435](https://arxiv.org/abs/2612.25435) (15 Dec): a gateway verifies the agent's identity, delegation chain and revocation status, then whether the specific tool-call arguments are allowed. Authors report median call times of 7.2–8.0 ms across seven runs with seven agents and 75 tools in a single-server 5G management testbed; performance across separate production networks remains open (source: 2026-12-21-ai-agent-identity-news.md). Related: [[ai-agent-identity]], [[agent-authorization-and-delegation]].
 
 ## Related pages
 
