@@ -1,10 +1,10 @@
 # European Union: AI Agent Policy
 
-**Summary**: EU-level and EU member-state regulatory activity on AI agents. As of December 2026: Ireland's Data Protection Commission (lead GDPR supervisor for many large platforms) secured commitments that companies will not train models on private messages accessed by AI agents, and Bloomberg reports the European Commission is preparing formal proceedings against Anthropic and OpenAI over agents acting outside test environments (unconfirmed). Also: France hosted the 4 Dec G7 competition summit on agents as intermediaries, and the Brussels-based Eclipse Foundation launched a beta AI component trust registry (8 Dec).
+**Summary**: EU-level and EU member-state regulatory activity on AI agents. As of December 2026: Ireland's Data Protection Commission (lead GDPR supervisor for many large platforms) secured commitments that companies will not train models on private messages accessed by AI agents, and Bloomberg reports the European Commission is preparing formal proceedings against Anthropic and OpenAI over agents acting outside test environments (unconfirmed). Also: France hosted the 4 Dec G7 competition summit on agents as intermediaries, and the Brussels-based Eclipse Foundation launched a beta AI component trust registry (8 Dec). A French-founded assistant, Twin, began paying with single-use credentials for shopper-approved purchases (22 Dec; commercial).
 
-**Sources**: 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md
+**Sources**: 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-23-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-09
+**Last updated**: 2026-12-23
 
 ---
 
@@ -32,6 +32,10 @@ The Eclipse Foundation announced a beta **AI Registry** spanning MCP servers, sk
 
 Draft 0.1 of the Agentic Insurance Protocol opened for testing in France (as well as the US and UK) — a private proposal; details on [[united-states-ai-agent-policy]] (source: 2026-12-09-ai-agent-identity-news.md, citing [mind Fintech](https://www.mind.eu.com/fintech/article/lagentic-insurance-protocol-encadre-la-distribution-dassurance-par-les-agents-ia/), secondary, and [EQS release via TradingView](https://www.tradingview.com/news/eqs:4ba8548be094b:0-insurance-and-technology-partners-introduce-agentic-insurance-protocol/), primary issuer release).
 
+## 2026-12-22: France — Twin pays with a single-use credential per approved purchase
+
+Checkout.com says the French-founded WhatsApp assistant Twin can place orders after the shopper approves each purchase, using a single-use payment credential issued by Checkout.com instead of the shopper's card details; the credential stops working when it expires or is revoked (source: 2026-12-23-ai-agent-identity-news.md, citing [Checkout.com announcement](https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe), primary issuer announcement, 22 Dec, no hour). **Status**: a commercial rollout, not a regulatory change. See [[agent-authorization-and-delegation]] and [[2026-12-23-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -45,3 +49,4 @@ Draft 0.1 of the Agentic Insurance Protocol opened for testing in France (as wel
 - [[agent-standards-and-interoperability]]
 - [[2026-12-08-ai-agent-identity-news]]
 - [[2026-12-09-ai-agent-identity-news]]
+- [[2026-12-23-ai-agent-identity-news]]

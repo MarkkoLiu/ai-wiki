@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-23 (catch-up ingest of 2026-12-22 and 2026-12-23)
+
+**Sources ingested**: `raw/2026-12-22-ai-agent-identity-news.md` (Tuesday; no research; window 21 Dec 09:05:04 to 22 Dec 18:07:12 Helsinki) and `raw/2026-12-23-ai-agent-identity-news.md` (Wednesday; no research; window 22 Dec 18:07:12 to 23 Dec 09:17:11). Windows chain cleanly from the 12-21 cutoff.
+
+**Pages created**: `wiki/2026-12-22-ai-agent-identity-news.md`, `wiki/2026-12-23-ai-agent-identity-news.md`. No new concept or country pages (the French item is on the European Union page, where earlier French items are recorded).
+
+**Pages updated**: `united-states-ai-agent-policy.md` (Anthropic guidance on relayed approvals; Amazon–Instinct), `european-union-ai-agent-policy.md` (Twin/Checkout.com; summary extended), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change; bill 1092 SE status re-checked), `index.md`.
+
+**Contradictions / corrections**: none. The Amazon–Instinct integration does not reverse Amazon's September block of Meta's Muse, which concerned undisclosed access. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted. *Gaps*: the Anthropic change log and the Checkout.com announcement give no publication hour, so their position relative to the report cutoffs is unverified.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-21 (ingest of 2026-12-21)
 
 **Source ingested**: `raw/2026-12-21-ai-agent-identity-news.md` (Monday; research section present; window 18 Dec 12:49:11 to 21 Dec 09:05:04 Helsinki — chains cleanly from the 12-18 cutoff).
