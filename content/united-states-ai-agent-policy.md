@@ -2,9 +2,9 @@
 
 **Summary**: NIST guidance (2026-08) argues AI agents need first-class identities — unique identifiers, credentials, and entitlements bound to a responsible user or system — building on existing standards like OAuth 2.0 and SPIFFE.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md, 2026-12-22-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-10-ai-agent-identity-news.md, 2026-09-15-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-17-ai-agent-identity-news.md, 2026-09-22-ai-agent-identity-news.md, 2026-09-24-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-30-ai-agent-identity-news.md, 2026-10-01-ai-agent-identity-news.md, 2026-10-02-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-25-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-17-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md, 2026-12-22-ai-agent-identity-news.md, 2026-12-24-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-23
+**Last updated**: 2026-12-24
 
 ---
 
@@ -233,6 +233,15 @@ Anthropic's change log records new guidance in Claude's constitution on assessin
 
 US users can receive Amazon product recommendations through the outside assistant Instinct without linking an Amazon account; continuing to shop or ordering requires following a link to Amazon's site or app and completing the purchase there while signed in (source: 2026-12-22-ai-agent-identity-news.md, citing [Amazon launch announcement](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping), primary, 21 Dec; [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/), secondary, 21 Dec 16:52 Helsinki). The assistant receives no authority to buy on the customer's behalf. **Status**: a commercial integration. It does not reverse the September block of Meta's Muse (2026-09-21 above), which concerned undisclosed access; here Amazon announced the integration and kept checkout to itself. Compare the Amazon v. Perplexity hearing (2026-11-20 above). See [[2026-12-22-ai-agent-identity-news]].
 
+## 2026-12-23: AP reports banks place losses from authorized agent access on customers (secondary)
+
+AP reports that JPMorgan Chase, Citi and Wells Fargo have added or clarified account terms placing responsibility for losses from AI-agent activity on **customers who authorize an agent to access their accounts** (source: 2026-12-24-ai-agent-identity-news.md, citing [Associated Press](https://apnews.com/article/ai-agents-personal-finance-privacy-security-safety-63f72f88299f32a39278ca4db9e6df96), secondary, 23 Dec). **Status**: the banks' contractual position — not a new regulation, and not a ruling on who bears losses in a disputed case. What is new is the comparison of how the banks treat losses; the access blocks and Wells Fargo's supervision terms were already recorded (2026-10-25 above).
+
+- **Relation to earlier entries**: the October reporting said Citi bars agent logins and transactions. The report does not explain how Citi's loss terms and that bar fit together (**needs verification**); a term assigning losses does not by itself mean the bank permits the access.
+- **Compare**: the Bank Policy Institute's principles (2026-12-08 above) argue AI providers should bear liability for harm from their own conduct or from agent actions taken *without* express customer authorization. The terms AP describes concern customers who *did* authorize an agent, so the two are not in direct conflict.
+
+See [[agent-authorization-and-delegation]] and [[2026-12-24-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -278,3 +287,4 @@ US users can receive Amazon product recommendations through the outside assistan
 - [[2026-12-09-ai-agent-identity-news]]
 - [[2026-12-11-ai-agent-identity-news]]
 - [[2026-12-22-ai-agent-identity-news]]
+- [[2026-12-24-ai-agent-identity-news]]

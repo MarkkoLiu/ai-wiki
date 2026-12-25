@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-24 (ingest of 2026-12-24)
+
+**Source ingested**: `raw/2026-12-24-ai-agent-identity-news.md` (Thursday; no research; window 23 Dec 09:17:11 to 24 Dec 09:02:13 Helsinki — chains cleanly from the 12-23 cutoff).
+
+**Pages created**: `wiki/2026-12-24-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `united-states-ai-agent-policy.md` (AP on bank terms allocating losses from authorized agent access), `agent-standards-and-interoperability.md` (draft-ihsanullah-dnsid rev. 02, first appearance), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change), `index.md`.
+
+**Contradictions / corrections**: none. The bank terms extend the 2026-10-25 supervision and access-block reporting and do not directly conflict with the 2026-12-08 Bank Policy Institute principles, which address actions without customer authorization. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted. *Gaps*: how Citi's loss terms fit with its October bar on agent logins and transactions is not explained (**needs verification**); the report does not say what changed in the DNS draft from earlier revisions.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-23 (catch-up ingest of 2026-12-22 and 2026-12-23)
 
 **Sources ingested**: `raw/2026-12-22-ai-agent-identity-news.md` (Tuesday; no research; window 21 Dec 09:05:04 to 22 Dec 18:07:12 Helsinki) and `raw/2026-12-23-ai-agent-identity-news.md` (Wednesday; no research; window 22 Dec 18:07:12 to 23 Dec 09:17:11). Windows chain cleanly from the 12-21 cutoff.

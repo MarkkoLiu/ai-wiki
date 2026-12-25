@@ -2,9 +2,9 @@
 
 **Summary**: The technical standards layer beneath national policy — runtime control, agent discovery, workload identity, and delegation protocols — and the recurring finding that discovery, identity, authorization, and accountability are distinct layers that are often conflated.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-17-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-17-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md, 2026-12-24-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-21
+**Last updated**: 2026-12-24
 
 ---
 
@@ -186,6 +186,12 @@ The UK Office for Digital Identities and Attributes plans to explore machine-rea
 - **UK Open Banking interim guidance (18 Dec; primary)**: an optional request signal for AI-client involvement and an optional persistent identifier for the customer's agent connection — a disclosure convention, explicitly not agent authentication or proof of authorization; voluntary (source: 2026-12-21-ai-agent-identity-news.md, citing [Open Banking Limited announcement](https://www.openbanking.org.uk/news/supporting-the-use-of-ai-agents-in-open-banking/) and [interim guidance](https://docs.openbanking.org.uk/docs/good-practice-guidance-regarding-the-use-of-ai-agents)). See [[united-kingdom-ai-agent-policy]].
 - **draft-pandey-agent-identity rev. 03 (16 Dec; individual draft, no IETF endorsement)**: Appendix B constrains onward delegation — child agents within the parent's tools, budget and time window; spending charged against every upstream budget; single-use approvals (source: 2026-12-21-ai-agent-identity-news.md, citing [draft-pandey-agent-identity-03, Appendix B](https://datatracker.ietf.org/doc/html/draft-pandey-agent-identity-03#appendix-B)). Progression from rev. 02 (2026-12-07 section above). See [[research]].
 
+## 2026-12-23: DNS-anchored durable agent identity (individual draft, rev. 02)
+
+*DNS-Anchored Durable Identity for AI Agents*, revision 02, proposes using the DNS domain of an **accountable organization or person** as a durable identity anchor for an agent, with references to its verification material, lifecycle history and status (source: 2026-12-24-ai-agent-identity-news.md, citing [draft-ihsanullah-dnsid-02](https://www.ietf.org/ietf-ftp/internet-drafts/draft-ihsanullah-dnsid-02.html) and [IETF Datatracker history](https://datatracker.ietf.org/doc/draft-ihsanullah-dnsid/history/), primary, 23 Dec). It would help a verifier identify who stands behind an agent; it would not by itself prove that a user authorized a particular action. **Status**: an individual Internet-Draft, not an adopted IETF standard. First appearance of this draft in the wiki; the report does not say what changed from earlier revisions.
+
+Other DNS-based work recorded here: Agent Name Service (2026-11-11 above) and IMDA's exploration of DNS-based verification (2026-11-18 above). The report states no link between them and this draft. See [[ai-agent-identity]] and [[2026-12-24-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -229,3 +235,4 @@ The UK Office for Digital Identities and Attributes plans to explore machine-rea
 - [[2026-12-08-ai-agent-identity-news]]
 - [[2026-12-09-ai-agent-identity-news]]
 - [[2026-12-17-ai-agent-identity-news]]
+- [[2026-12-24-ai-agent-identity-news]]
