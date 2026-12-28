@@ -4,6 +4,30 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-28 (ingest of 2026-12-28)
+
+**Source ingested**: `raw/2026-12-28-ai-agent-identity-news.md` (Monday; research section present, one item; window 25 Dec 09:04:45 to 28 Dec 09:04:30 Helsinki — chains cleanly from the 12-25 cutoff).
+
+**Pages created**: `wiki/2026-12-28-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `research.md` (sixteenth roundup: draft-duda-agent-id-framework rev. 01, first appearance), `agent-standards-and-interoperability.md`, `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change), `index.md`.
+
+**Contradictions / corrections**: none. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted and was not re-checked in this report. *Gap*: the report does not say what changed in the Duda draft from its earlier revision.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
+## 2026-12-25 (ingest of 2026-12-25)
+
+**Source ingested**: `raw/2026-12-25-ai-agent-identity-news.md` (Friday; no research; window 24 Dec 09:02:13 to 25 Dec 09:04:45 Helsinki — chains cleanly from the 12-24 cutoff).
+
+**Pages created**: `wiki/2026-12-25-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `india-ai-agent-policy.md` (MeitY AI regulatory framework consultation, Question 9; summary extended), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change; bill 1092 SE status re-checked), `index.md`.
+
+**Contradictions / corrections**: none. The Indian paper is a consultation, so the "no national agent-ID scheme" statement stands. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-24 (ingest of 2026-12-24)
 
 **Source ingested**: `raw/2026-12-24-ai-agent-identity-news.md` (Thursday; no research; window 23 Dec 09:17:11 to 24 Dec 09:02:13 Helsinki — chains cleanly from the 12-23 cutoff).

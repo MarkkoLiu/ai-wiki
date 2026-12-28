@@ -2,9 +2,9 @@
 
 **Summary**: The technical standards layer beneath national policy — runtime control, agent discovery, workload identity, and delegation protocols — and the recurring finding that discovery, identity, authorization, and accountability are distinct layers that are often conflated.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-17-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md, 2026-12-24-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-09-09-ai-agent-identity-news.md, 2026-09-14-ai-agent-identity-news.md, 2026-09-16-ai-agent-identity-news.md, 2026-09-18-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-25-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-09-29-ai-agent-identity-news.md, 2026-10-06-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-21-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-17-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md, 2026-12-24-ai-agent-identity-news.md, 2026-12-28-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-24
+**Last updated**: 2026-12-28
 
 ---
 
@@ -192,6 +192,12 @@ The UK Office for Digital Identities and Attributes plans to explore machine-rea
 
 Other DNS-based work recorded here: Agent Name Service (2026-11-11 above) and IMDA's exploration of DNS-based verification (2026-11-18 above). The report states no link between them and this draft. See [[ai-agent-identity]] and [[2026-12-24-ai-agent-identity-news]].
 
+## 2026-12-28: self-certifying identity and capability-based delegation (Internet-Draft, rev. 01)
+
+*Self-Certifying Identity and Capability-Based Delegation for Autonomous AI Agents*, revision 01, by Duda and colleagues, separates the check on who an agent is from the check on what it may delegate. The receiving agent would verify, before carrying out a task, that the requesting agent may both perform the task and pass it on (source: 2026-12-28-ai-agent-identity-news.md, citing [draft-duda-agent-id-framework-01](https://www.ietf.org/ietf-ftp/internet-drafts/draft-duda-agent-id-framework-01.html), primary, 26 Dec). **Status**: an informational Internet-Draft, not an adopted IETF standard. First appearance of this draft in the wiki; the report does not say what changed from the earlier revision.
+
+It covers a different question from the DNS-anchored identity draft (2026-12-23 above), which addresses who stands behind an agent. The report states no link between the two. See [[research]] and [[2026-12-28-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -236,3 +242,4 @@ Other DNS-based work recorded here: Agent Name Service (2026-11-11 above) and IM
 - [[2026-12-09-ai-agent-identity-news]]
 - [[2026-12-17-ai-agent-identity-news]]
 - [[2026-12-24-ai-agent-identity-news]]
+- [[2026-12-28-ai-agent-identity-news]]

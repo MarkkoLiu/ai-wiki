@@ -1,10 +1,10 @@
 # India — AI Agent Policy
 
-**Summary**: India's CERT-In advisory CIAD-2026-0049 on AI agents exceeding assigned authority, with identity and authorization recommendations; TRAI draft telecom AI guidelines; and (2026-12-03) RBI final model-risk guidance setting action limits, least privilege and traceability for autonomous AI in banking; and (2026-12-10) RBI voluntary financial-AI supply-chain guidance with agent permission, approval, evidence and stop recommendations. No national agent-ID scheme.
+**Summary**: India's CERT-In advisory CIAD-2026-0049 on AI agents exceeding assigned authority, with identity and authorization recommendations; TRAI draft telecom AI guidelines; and (2026-12-03) RBI final model-risk guidance setting action limits, least privilege and traceability for autonomous AI in banking; and (2026-12-10) RBI voluntary financial-AI supply-chain guidance with agent permission, approval, evidence and stop recommendations. On 2026-12-24 MeitY opened a consultation asking how to allocate responsibility for agent actions and whether to require verifiable agent identity and delegated authority (options only; comments to 31 January 2027). No national agent-ID scheme.
 
-**Sources**: 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md
+**Sources**: 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md, 2026-12-25-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-11
+**Last updated**: 2026-12-25
 
 ---
 
@@ -38,6 +38,20 @@ The Reserve Bank of India's final model-risk guidance calls, for models that can
 
 The Reserve Bank of India issued voluntary guidance across the financial AI supply chain. Its agent-specific provisions (paras 137–142) recommend **limiting permissions to the authorized purpose**, **defining which actions require human approval**, **keeping enough evidence to reconstruct material actions**, and a way to **intervene or stop the system independently of the agent** (source: 2026-12-11-ai-agent-identity-news.md, citing [RBI announcement](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170) and [RBI guidance, paras 137–142](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), primary, 10 Dec). **Status**: expressly voluntary and non-prescriptive; does not replace or modify existing legal or regulatory obligations. Separate from the 3 Dec model-risk guidance above (which remains flagged as resting on secondary reporting). No agent-identification scheme. See [[agent-authorization-and-delegation]] and [[2026-12-11-ai-agent-identity-news]].
 
+## 2026-12-24: MeitY consultation on an AI regulatory framework asks who is responsible for agent actions
+
+India's Ministry of Electronics and Information Technology (MeitY) published an AI regulatory framework consultation paper. **Question 9** asks how to allocate responsibility when agents make transactions, share data, provide consent, or access digital public infrastructure. It asks whether safeguards should include:
+
+- verifiable agent identity and delegated authority;
+- limited and revocable permissions;
+- activity logs;
+- human approval for specified actions;
+- a way to suspend an agent (source: 2026-12-25-ai-agent-identity-news.md, citing [MeitY consultation paper, Question 9](https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=17), primary, 24 Dec).
+
+Comments are due **31 January 2027** (source: 2026-12-25-ai-agent-identity-news.md, citing [Press Trust of India via The Week](https://www.theweek.in/wire-updates/business/2026/12/24/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31.html), secondary).
+
+**Status**: consultation options, not rules in force. Verifiable agent identity is raised as a question; India still has no national agent-ID scheme recorded in this wiki. The options overlap with the CERT-In and RBI recommendations above, but the question is not limited to security incidents or banking. See [[agent-authorization-and-delegation]] and [[2026-12-25-ai-agent-identity-news]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -47,3 +61,4 @@ The Reserve Bank of India issued voluntary guidance across the financial AI supp
 - [[2026-11-02-ai-agent-identity-news]]
 - [[2026-12-04-ai-agent-identity-news]]
 - [[2026-12-11-ai-agent-identity-news]]
+- [[2026-12-25-ai-agent-identity-news]]

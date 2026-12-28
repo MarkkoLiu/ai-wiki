@@ -2,9 +2,9 @@
 
 **Summary**: Academic papers, preprints, and technical studies on AI-agent identity, authorization, and accountability, surfaced in Monday research roundups.
 
-**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md
+**Sources**: 2026-09-14-ai-agent-identity-news.md, 2026-09-21-ai-agent-identity-news.md, 2026-09-28-ai-agent-identity-news.md, 2026-10-12-ai-agent-identity-news.md, 2026-10-19-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md, 2026-12-28-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-21
+**Last updated**: 2026-12-28
 
 ---
 
@@ -305,6 +305,13 @@ Karmendra Pandey, [draft-pandey-agent-identity-03, Appendix B](https://datatrack
 ### Agent Identity Fabric — checking the arguments of each tool call (preprint)
 Vipin Rathi et al., [arXiv:2612.25435](https://arxiv.org/abs/2612.25435) (15 Dec): a gateway verifies the agent's identity, delegation chain and revocation status, then whether the specific tool-call arguments are allowed. Authors report median call times of 7.2–8.0 ms across seven runs with seven agents and 75 tools in a single-server 5G management testbed; performance across separate production networks remains open (source: 2026-12-21-ai-agent-identity-news.md). Related: [[ai-agent-identity]], [[agent-authorization-and-delegation]].
 
+## 2026-12-28: separate checks for performing a task and for delegating it
+
+Sixteenth Monday roundup, with one item. The summary rests on the report's reading of the primary source (source: 2026-12-28-ai-agent-identity-news.md). See [[2026-12-28-ai-agent-identity-news]].
+
+### Self-Certifying Identity and Capability-Based Delegation for Autonomous AI Agents (Internet-Draft, rev. 01)
+Duda and colleagues, [draft-duda-agent-id-framework-01](https://www.ietf.org/ietf-ftp/internet-drafts/draft-duda-agent-id-framework-01.html) (26 Dec): proposes separate checks for who an agent is and what it may delegate. Before carrying out a task, the receiving agent would verify that the requesting agent has permission both to perform the task and to pass it on. The report notes this matters when different providers operate the two agents. An informational Internet-Draft, not an adopted IETF standard. First appearance in this wiki; the report does not say what changed from the earlier revision (source: 2026-12-28-ai-agent-identity-news.md). Related: [[agent-authorization-and-delegation]], [[agent-standards-and-interoperability]], [[ai-agent-identity]].
+
 ## Related pages
 
 - [[agent-authorization-and-delegation]]
@@ -329,3 +336,4 @@ Vipin Rathi et al., [arXiv:2612.25435](https://arxiv.org/abs/2612.25435) (15 Dec
 - [[china-ai-agent-policy]]
 - [[2026-12-07-ai-agent-identity-news]]
 - [[2026-12-14-ai-agent-identity-news]]
+- [[2026-12-28-ai-agent-identity-news]]
