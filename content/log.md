@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-29 (ingest of 2026-12-29)
+
+**Source ingested**: `raw/2026-12-29-ai-agent-identity-news.md` (Tuesday; no research; window 28 Dec 09:04:30 to 29 Dec 09:01:15 Helsinki — chains cleanly from the 12-28 cutoff).
+
+**Pages created**: `wiki/2026-12-29-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `south-korea-ai-agent-policy.md` (company responsibility for personal data processed by agents; PIPC guidance; summary extended), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change), `index.md`.
+
+**Contradictions / corrections**: none. The Korean item (data-protection responsibility) and the US bank terms in the 12-24 report (contractual account losses) address different questions. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted and was not re-checked in this report. *Gap*: whether the Korean guidance itself states the responsibility position as Yonhap words it, and whether it is binding, needs verification.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-28 (ingest of 2026-12-28)
 
 **Source ingested**: `raw/2026-12-28-ai-agent-identity-news.md` (Monday; research section present, one item; window 25 Dec 09:04:45 to 28 Dec 09:04:30 Helsinki — chains cleanly from the 12-25 cutoff).
