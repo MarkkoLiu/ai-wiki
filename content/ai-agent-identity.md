@@ -2,9 +2,9 @@
 
 **Summary**: The emerging concept of giving AI agents their own verifiable digital identity — separate from, but bound to, the human, company, or institution they act for — so their actions can be scoped, authorized, and audited.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md, 2026-12-16-ai-agent-identity-news.md, 2026-12-17-ai-agent-identity-news.md, 2026-12-18-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md, 2026-12-22-ai-agent-identity-news.md, 2026-12-23-ai-agent-identity-news.md, 2026-12-24-ai-agent-identity-news.md, 2026-12-25-ai-agent-identity-news.md, 2026-12-28-ai-agent-identity-news.md, 2026-12-29-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-09-07-ai-agent-identity-news.md, 2026-09-08-ai-agent-identity-news.md, 2026-10-26-ai-agent-identity-news.md, 2026-10-27-ai-agent-identity-news.md, 2026-10-28-ai-agent-identity-news.md, 2026-10-29-ai-agent-identity-news.md, 2026-10-30-ai-agent-identity-news.md, 2026-11-02-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-09-ai-agent-identity-news.md, 2026-11-11-ai-agent-identity-news.md, 2026-11-12-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-16-ai-agent-identity-news.md, 2026-11-18-ai-agent-identity-news.md, 2026-11-19-ai-agent-identity-news.md, 2026-11-23-ai-agent-identity-news.md, 2026-11-24-ai-agent-identity-news.md, 2026-11-25-ai-agent-identity-news.md, 2026-11-27-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-01-ai-agent-identity-news.md, 2026-12-02-ai-agent-identity-news.md, 2026-12-03-ai-agent-identity-news.md, 2026-12-04-ai-agent-identity-news.md, 2026-12-07-ai-agent-identity-news.md, 2026-12-08-ai-agent-identity-news.md, 2026-12-09-ai-agent-identity-news.md, 2026-12-10-ai-agent-identity-news.md, 2026-12-11-ai-agent-identity-news.md, 2026-12-14-ai-agent-identity-news.md, 2026-12-15-ai-agent-identity-news.md, 2026-12-16-ai-agent-identity-news.md, 2026-12-17-ai-agent-identity-news.md, 2026-12-18-ai-agent-identity-news.md, 2026-12-21-ai-agent-identity-news.md, 2026-12-22-ai-agent-identity-news.md, 2026-12-23-ai-agent-identity-news.md, 2026-12-24-ai-agent-identity-news.md, 2026-12-25-ai-agent-identity-news.md, 2026-12-28-ai-agent-identity-news.md, 2026-12-29-ai-agent-identity-news.md, 2026-12-30-ai-agent-identity-news.md
 
-**Last updated**: 2026-12-29
+**Last updated**: 2026-12-30
 
 ---
 
@@ -205,6 +205,11 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - **Autonomous processing does not remove the company's responsibility (South Korea)**: companies generally remain responsible for personal data their agents process, even after a user permits a booking or purchase (source: 2026-12-29-ai-agent-identity-news.md, citing [Yonhap](https://en.yna.co.kr/view/AEN20261228006200315?section=k-biz%2Findex), secondary, 28 Dec). This concerns data protection; it does not create an agent identifier. See [[south-korea-ai-agent-policy]].
 - No new Estonia source. See [[estonia-ai-agent-id]].
 
+## Update 2026-12-30
+
+- **Identity as a monitoring record (Hong Kong)**: a practice guide for financial institutions recommends logging which agent acted and with which credential, plus its delegated authority when available, so that unusual access can be flagged even when the credential is valid (source: 2026-12-30-ai-agent-identity-news.md, citing [Practice Guide for Addressing A.I.-driven Cyber Risks, p. 83](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=83), primary). This is a detection practice; the report does not describe a new agent identifier. See [[china-ai-agent-policy]].
+- No new Estonia source. See [[estonia-ai-agent-id]].
+
 ## Related pages
 
 - [[agent-standards-and-interoperability]]
@@ -265,3 +270,4 @@ Estonia's cabinet discussed (10 Nov) a draft Public Information Act § 43(10) am
 - [[2026-12-25-ai-agent-identity-news]]
 - [[2026-12-28-ai-agent-identity-news]]
 - [[2026-12-29-ai-agent-identity-news]]
+- [[2026-12-30-ai-agent-identity-news]]

@@ -4,6 +4,18 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-30 (ingest of 2026-12-30)
+
+**Source ingested**: `raw/2026-12-30-ai-agent-identity-news.md` (Wednesday; no research; window 29 Dec 09:01:15 to 30 Dec 10:06:47 Helsinki — chains cleanly from the 12-29 cutoff).
+
+**Pages created**: `wiki/2026-12-30-ai-agent-identity-news.md`. No new concept or country pages (the Hong Kong item is on the China page, where earlier HKMA items are recorded).
+
+**Pages updated**: `china-ai-agent-policy.md` (Hong Kong practice guide on detecting agents acting beyond their authority; summary extended), `agent-authorization-and-delegation.md`, `ai-agent-identity.md`, `estonia-ai-agent-id.md` (no change), `index.md`.
+
+**Contradictions / corrections**: none. The guide adds to the HKMA registry proposals and Project SAGE without changing their status. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted and was not re-checked in this report. *Gap*: the guide's supervisory status and any link to Project SAGE need verification.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-29 (ingest of 2026-12-29)
 
 **Source ingested**: `raw/2026-12-29-ai-agent-identity-news.md` (Tuesday; no research; window 28 Dec 09:04:30 to 29 Dec 09:01:15 Helsinki — chains cleanly from the 12-28 cutoff).

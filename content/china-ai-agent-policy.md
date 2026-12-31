@@ -1,10 +1,10 @@
 # China: AI Agent Identity Policy
 
-**Summary**: China reportedly introduced a national standard for AI-agent interconnection that includes unified identity management and identity-code provisions for AI agents (2026-06-26, secondary reporting). On 2026-11-27 the CAC published primary distributed digital-identity provisions whose Article 34 encourages (voluntary) agent identification, effective 1 March 2027.
+**Summary**: China reportedly introduced a national standard for AI-agent interconnection that includes unified identity management and identity-code provisions for AI agents (2026-06-26, secondary reporting). On 2026-11-27 the CAC published primary distributed digital-identity provisions whose Article 34 encourages (voluntary) agent identification, effective 1 March 2027. Also covers Hong Kong SAR, a separate regulatory jurisdiction, including a 2026-12-30 practice guide on detecting agents that act beyond their authority.
 
-**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md
+**Sources**: 2026-09-04-ai-agent-identity-news.md, 2026-10-16-ai-agent-identity-news.md, 2026-10-18-ai-agent-identity-news.md, 2026-11-04-ai-agent-identity-news.md, 2026-11-05-ai-agent-identity-news.md, 2026-11-06-ai-agent-identity-news.md, 2026-11-13-ai-agent-identity-news.md, 2026-11-30-ai-agent-identity-news.md, 2026-12-30-ai-agent-identity-news.md
 
-**Last updated**: 2026-11-30
+**Last updated**: 2026-12-30
 
 ---
 
@@ -47,6 +47,14 @@ The Cyberspace Administration of China and ten other departments published provi
 
 **Relation to earlier claims**: this is the first *primary* Chinese government text in this wiki that ties agent identification to a national identity framework. It is a separate instrument from the June 2026 AI-agent interconnection standard recorded above from secondary SCMP reporting; the report cautions that Article 34's encouragement should not be confused with a finalized standalone agent-interconnection standard. Not a contradiction — the June standard is neither confirmed nor overturned, and its content still **needs verification** against primary text. Note the voluntary, credential-based model here differs in kind from the "identity-code" framing in the SCMP account; whether the two will be linked is not stated. See [[2026-11-30-ai-agent-identity-news]], [[ai-agent-identity]].
 
+## 2026-12-30: Hong Kong SAR — detecting agents that act beyond their authority
+
+The [Practice Guide for Addressing A.I.-driven Cyber Risks, p. 83](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=83), published on the HKMA website, describes how financial institutions can spot an agent that uses **valid credentials outside its assigned task**. It recommends recording the agent's identity, credential, source address, timing, target systems and action volume, plus delegated authority when available. Banks can compare those records with the agent's expected activity to flag unusual access (source: 2026-12-30-ai-agent-identity-news.md, primary, 30 December 2026). The guide is attributed to a task force convened by the HKMA (source: 2026-12-30-ai-agent-identity-news.md, citing [GRC+ regulatory digest](https://grc.plus/us/updates/?country=-), secondary). The exact publication time was unavailable.
+
+**Relation to earlier entries**: this adds a detection practice to HKMA's work on agent registries (15 October) and on verifying agent identity and delegated authority (Project SAGE, 2 November). It does not contradict either. The report describes recommendations; it does not report an adopted agent registry or identity requirement.
+
+**Needs verification**: whether supervisors expect banks to follow the guide, and whether it is connected to Project SAGE or the planned registry work.
+
 ## Related pages
 
 - [[ai-agent-identity]]
@@ -60,3 +68,4 @@ The Cyberspace Administration of China and ten other departments published provi
 - [[2026-11-13-ai-agent-identity-news]]
 - [[2026-11-30-ai-agent-identity-news]]
 - [[agent-authorization-and-delegation]]
+- [[2026-12-30-ai-agent-identity-news]]
