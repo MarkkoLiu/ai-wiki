@@ -2,6 +2,10 @@
 
 Table of contents for the LLM Wiki.
 
+## Year in review
+
+- [[2026-in-review|2026 in review: AI agents and public services]] — selected government sources on identity, delegated authority and accountability, with questions for 2027.
+
 ## Dated source digests
 
 - [[2026-09-04-ai-agent-identity-news]] — first-run baseline digest on AI-agent digital identity news.

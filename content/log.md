@@ -4,6 +4,10 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2026-12-31 (year in review)
+
+**Created**: [[2026-in-review|2026 in review: AI agents and public services]] and linked it from [[index]]. This personal retrospective draws on the existing September–December reports listed on the page and links directly to the primary sources. No raw reports changed.
+
 ## 2026-12-30 (ingest of 2026-12-30)
 
 **Source ingested**: `raw/2026-12-30-ai-agent-identity-news.md` (Wednesday; no research; window 29 Dec 09:01:15 to 30 Dec 10:06:47 Helsinki — chains cleanly from the 12-29 cutoff).
