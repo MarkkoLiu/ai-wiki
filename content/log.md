@@ -4,9 +4,33 @@ Append-only record of all operations on this wiki.
 
 ---
 
+## 2027-01-01 (ingest of 2027-01-01)
+
+**Source ingested**: `raw/2027-01-01-ai-agent-identity-news.md` (Friday; no research; window 31 Dec 12:20:05 to 1 Jan 09:00:05 Helsinki — chains cleanly from the 12-31 cutoff). The report found no new relevant sources in either section.
+
+**Pages created**: `wiki/2027-01-01-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `estonia-ai-agent-id.md` (no change), `index.md`.
+
+**Contradictions / corrections**: none. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted as last checked on 2026-12-25 and was not re-checked in this report.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
+
 ## 2026-12-31 (year in review)
 
 **Created**: [[2026-in-review|2026 in review: AI agents and public services]] and linked it from [[index]]. This personal retrospective draws on the existing September–December reports listed on the page and links directly to the primary sources. No raw reports changed.
+
+## 2026-12-31 (ingest of 2026-12-31)
+
+**Source ingested**: `raw/2026-12-31-ai-agent-identity-news.md` (Thursday; no research; window 30 Dec 10:06:47 to 31 Dec 12:20:05 Helsinki — chains cleanly from the 12-30 cutoff). The report found no new relevant sources in either section.
+
+**Pages created**: `wiki/2026-12-31-ai-agent-identity-news.md`. No new concept or country pages.
+
+**Pages updated**: `estonia-ai-agent-id.md` (no change), `index.md`.
+
+**Contradictions / corrections**: none. The 2026-09-08 isikukood correction and 2026-10-25 agendikood position stand; 1092 SE is not enacted as last checked on 2026-12-25 and was not re-checked in this report.
+
+**Not modified**: nothing in `raw/` was altered. Publishing step not run (per scheduled-task instruction).
 
 ## 2026-12-30 (ingest of 2026-12-30)
 
